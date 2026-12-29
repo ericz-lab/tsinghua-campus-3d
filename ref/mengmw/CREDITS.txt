@@ -1,0 +1,31 @@
+Reference photographs only: looked at and measured, never used as textures, not redistributed. "Rights reserved" = no licence stated on the page.
+
+蒙民伟楼 (学生文化活动中心)
+arts1.jpg arts2.jpg arts3.jpg      https://www.arts.tsinghua.edu.cn/en/info/1125/1624.htm        清华大学艺术教育中心, rights reserved (arts2: whole building in snow, 2013)
+hall1.jpg hall2.jpg                https://www.hall.tsinghua.edu.cn/column/cgjs_dgnt             清华大学 (新清华学堂), rights reserved
+commons_mmw_full.jpg               https://commons.wikimedia.org/wiki/File:清華大學蒙民偉樓.jpg    葉又嘉, CC BY-SA 4.0, 2020
+video_9 / 14.3 / 36 / 40 / 53 / 57 / 59.jpg   frames of the clip at https://www.thepaper.cn/newsDetail_forward_29796708   人文清华 / 澎湃新闻, 2024-12-31, rights reserved
+
+蒙民伟人文楼
+renwen_south, renwen_cw1, cw2, cw3, cw5, cw7.jpg   http://www.sohu.com/a/338077961_120116685      facade contractor's article, Sept 2019, rights reserved (cw5 is a design picture)
+renwen_west.jpg renwen_se.jpg      http://www.ctwx.tsinghua.edu.cn/zxgk/lxwm.htm                 出土文献研究与保护中心, rights reserved
+renwen_west2.jpg                   https://www.1zj.com/2022/biaoshi_0312/89573.html              rights reserved
+renwen_sw.jpg                      http://baijiahao.baidu.com/s?id=1805990742739076730           rights reserved
+renwen_nw_site.jpg renwen_sw_site.jpg   https://www.tuef.tsinghua.edu.cn/info/1043/2411.htm      清华大学教育基金会, rights reserved (building site)
+also used: ../bld_center/蒙民偉人文樓.jpg, _civil_engineering_building_of_Tsinghua_University_20190709093148_.jpg (Wikimedia Commons, see ../bld_center)
+
+蒙民伟音乐厅
+yinyue_south.jpg     http://www.huitu.com/photo/show/20181126/090613130037.html      汇图网 uploader 555661, rights reserved
+yinyue_sw.jpg        http://www.huitu.com/photo/show/20121029/125942163330.html      汇图网 uploader 953, rights reserved
+yinyue_south4.jpg    http://www.huitu.com/photo/show/20170401/225811627020.html      汇图网, rights reserved
+yinyue_group.jpg     http://tuchong.com/1513728/14131868/                            图虫 / 视觉中国, rights reserved
+yinyue_corner.jpg    https://max0706.tuchong.com/4512670/                            MAX, rights reserved
+yinyue_plaza_tuchong.jpg   https://tuchong.com/4794961/22583026/                     图虫, rights reserved
+yinyue_south2.jpg    page of bilibili BV1b84y1g7Ui (picture from mafengwo)          rights reserved
+yinyue_south3.jpg    http://www.meipian.cn/4vstgyd                                   陶笛老帅, rights reserved
+yinyue_side.jpg      http://sucai.redocn.com/jianzhu_3022767.html                    红动中国, rights reserved
+yinyue_east.jpg      https://baijiahao.baidu.com/s?id=1693630959789643900            rights reserved
+yinyue_sw2.jpg       https://www.toutiao.com/w/1730952067694663/                     清华大学, rights reserved
+yinyue_se.jpg        https://www.sohu.com/a/289912918_383037                         rights reserved
+also used: ../bld_center/Mong_Manwai_Concert_Hall_of_Tsinghua_University(_2).JPG, North_side_of_Mong_Manwai_Concert_Hall_in_Tsinghua_University.JPG (そらみみ, CC BY-SA 4.0), 蒙民偉音樂廳.jpg (葉又嘉, CC BY-SA 4.0), Wikimedia Commons
+Satellite picture: the one used by the whole project (research/crop.py).

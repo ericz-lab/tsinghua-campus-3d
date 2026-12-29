@@ -1,0 +1,22 @@
+off_jiasuo_bingsuo.jpg | https://www.tsinghua.edu.cn/__local/8/3A/BB/92131D488776E063D599A283A37_BF51C7B0_2001B6.jpg | page: https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm
+off_library.png | https://www.tsinghua.edu.cn/__local/B/AE/01/EBE46D66EF6F456C9AD90AA0C64_1C90A235_A66A0.png | page: https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm
+off_shuimu.png | https://www.tsinghua.edu.cn/__local/D/AA/A5/A74F70F8B9CC639E5E2A3D1107B_5E7C943D_E7C63.png | page: https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm
+off_gongziting.jpg | https://www.tsinghua.edu.cn/__local/6/EE/80/9A065A38DF72F3F9F59F642B3BD_50D53E6D_1CB05C.jpg | page: https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm
+off_observatory.png | https://www.tsinghua.edu.cn/__local/0/F5/E8/0C11DDB326ED9616B3106C60D8A_81E53E57_8BD17.png | page: https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm
+off_westgym.jpg | https://www.tsinghua.edu.cn/__local/9/1E/D7/C040DA1D46F11C38237F81F8EF8_B3CC4C54_149344.jpg | page: https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm
+off_likelou.jpg | https://www.tsinghua.edu.cn/__local/7/67/AF/E65BC413EDEF385BFFDBB1E283E_E3D43574_1FAE9A.jpg | page: https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm
+off_guyuetang.jpg | https://www.tsinghua.edu.cn/__local/5/97/6F/584D8F3F4F3A8D802F9BE8AA707_A2D69FD8_156341.jpg | page: https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm
+phys_001.jpg | https://oss.gooood.cn/uploads/2026/07/001-Physics-Building-Tsinghua-University-by-BIAD-Liyinong-studio-960x540.jpg | page: https://www.gooood.cn/physics-building-tsinghua-university-by-biad-liyinong-studio.htm (photo credits there)
+phys_003.jpg | https://oss.gooood.cn/uploads/2026/07/003-Physics-Building-Tsinghua-University-by-BIAD-Liyinong-studio-960x540.jpg | page: https://www.gooood.cn/physics-building-tsinghua-university-by-biad-liyinong-studio.htm (photo credits there)
+phys_007.jpg | https://oss.gooood.cn/uploads/2026/07/007-Physics-Building-Tsinghua-University-by-BIAD-Liyinong-studio.jpg | page: https://www.gooood.cn/physics-building-tsinghua-university-by-biad-liyinong-studio.htm (photo credits there)
+phys_010.jpg | https://oss.gooood.cn/uploads/2026/07/010-Physics-Building-Tsinghua-University-by-BIAD-Liyinong-studio-960x720.jpg | page: https://www.gooood.cn/physics-building-tsinghua-university-by-biad-liyinong-studio.htm (photo credits there)
+phys_012.jpg | https://oss.gooood.cn/uploads/2026/07/012-Physics-Building-Tsinghua-University-by-BIAD-Liyinong-studio.jpg | page: https://www.gooood.cn/physics-building-tsinghua-university-by-biad-liyinong-studio.htm (photo credits there)
+phys_014.jpg | https://oss.gooood.cn/uploads/2026/07/014-Physics-Building-Tsinghua-University-by-BIAD-Liyinong-studio.jpg | page: https://www.gooood.cn/physics-building-tsinghua-university-by-biad-liyinong-studio.htm (photo credits there)
+phys_016.jpg | https://oss.gooood.cn/uploads/2026/07/016-Physics-Building-Tsinghua-University-by-BIAD-Liyinong-studio-960x736.jpg | page: https://www.gooood.cn/physics-building-tsinghua-university-by-biad-liyinong-studio.htm (photo credits there)
+phys_020.jpg | https://oss.gooood.cn/uploads/2026/07/020-Physics-Building-Tsinghua-University-by-BIAD-Liyinong-studio-960x640.jpg | page: https://www.gooood.cn/physics-building-tsinghua-university-by-biad-liyinong-studio.htm (photo credits there)
+guyue_1 | https://www.tsinghua.edu.cn/__local/2/7D/A8/F050D4263D3FC38A5E4BD80A2A4_61CD207E_A8729.png | page: https://www.tsinghua.edu.cn/info/1661/92466.htm
+guyue_2 | https://www.tsinghua.edu.cn/__local/0/F2/ED/DAE95A904BD72DC2EEAB863B7F8_9027C2C9_149448.jpg | page: https://www.tsinghua.edu.cn/info/1661/92466.htm
+guyue_3 | https://www.tsinghua.edu.cn/__local/B/FE/B8/220D7F42FAA0F4BA00A7B1202F3_13480753_E55B.jpg | page: https://www.tsinghua.edu.cn/info/1661/92466.htm
+guyue_4 | https://www.tsinghua.edu.cn/__local/4/7A/DD/8BCE02078AC120A8FB1FF0A19ED_62A9033F_8C96.jpg | page: https://www.tsinghua.edu.cn/info/1661/92466.htm
+guyue_5 | https://www.tsinghua.edu.cn/__local/8/4F/86/5620C11D910F96C85EDB32E7021_C64D734D_DE73D.png | page: https://www.tsinghua.edu.cn/info/1661/92466.htm
+guyue_6 | https://www.tsinghua.edu.cn/__local/7/A1/26/609EF1E43611668131A475DB140_F41D77D3_16E31.jpg | page: https://www.tsinghua.edu.cn/info/1661/92466.htm

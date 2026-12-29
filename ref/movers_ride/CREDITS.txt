@@ -1,0 +1,6 @@
+Reference photographs for the movers_ride pack (looked at only for shapes, sizes and poses; nothing is copied into the models).
+Source: Wikimedia Commons, 960 px previews.
+beijing_electric_bicycles.jpg  File:Beijing-electric-bicycles-3729.jpg - Vmenkov - CC BY-SA 3.0
+beijing_intersection.jpg       File:Intersection of Dongsi West, Wangfujing, Wusi and Meishuguan streets, Beijing, with traffic.jpg - Daniel Case - CC BY-SA 3.0
+delivery_rider_resting.jpg     File:Meituan delivery rider resting on his scooter, China (2024).jpg - Kristoffer Trolle - CC BY 4.0
+delivery_rider_daqing.jpg      File:A JD.com food delivery worker in Daqing 20250601141557.jpg - TurnOnTheNight - CC BY-SA 4.0

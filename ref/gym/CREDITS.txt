@@ -1,0 +1,10 @@
+south_2019.jpg | File:清華大學綜合體育館.jpg | 葉又嘉 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3A%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8%E7%B6%9C%E5%90%88%E9%AB%94%E8%82%B2%E9%A4%A8.jpg
+north_2021.jpg | File:清華大學曹光彪體育館.jpg | 葉又嘉 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3A%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8%E6%9B%B9%E5%85%89%E5%BD%AA%E9%AB%94%E8%82%B2%E9%A4%A8.jpg
+zhulou_2023.jpg | File:從主樓看清華大學綜合體育館.jpg | 葉又嘉 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3A%E5%BE%9E%E4%B8%BB%E6%A8%93%E7%9C%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8%E7%B6%9C%E5%90%88%E9%AB%94%E8%82%B2%E9%A4%A8.jpg
+westfront_2015.jpg (shows 东区体育馆, NOT this building; not used) | File:Gymnasium of Tsinghua University.JPG | そらみみ (Soramimi) | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3AGymnasium_of_Tsinghua_University.JPG
+aerial_south_1920.jpg | 综合体育馆, 校园风光 page, Tsinghua University, all rights reserved, reference only | https://www.tsinghua.edu.cn/zjqh/xyfg/xyjg.htm
+bd_*.jpg | views cut from Baidu street panoramas of 2013-09-10 (ids 0100220000130910…: see research/bdpano.py list 560 -30 800 180) | (c) Baidu, reference only | https://map.baidu.com
+north_2025_ne.jpg | graduation ceremony 2025, Tsinghua University news page 119745, all rights reserved, reference only | https://www.tsinghua.edu.cn/__local/D/72/B4/4125A75280641541BFC36FC0FAB_D1F4E57F_5B32AF.jpeg
+north_2026_nw.jpg | graduation ceremony 2026, Tsinghua University news page 127044, all rights reserved, reference only | https://www.tsinghua.edu.cn/__local/5/8A/F3/FF5FF380086F674A8C5DFE3E0BC_6DAA8F42_5D0030.jpg
+north_2026_axis.jpg | graduation ceremony 2026, Tsinghua University news page 127094, all rights reserved, reference only | https://www.tsinghua.edu.cn/__local/D/A9/EA/7EB1727E1F04C8AFAF8A5B16147_E940B2E4_2EE6A9.jpg
+north_2025_near.jpg | graduation ceremony 2025, Tsinghua University news page 119765, all rights reserved, reference only | https://www.tsinghua.edu.cn/__local/6/39/BE/A872413E0FD42938F041E85B36D_DF1A4139_25D46.jpeg

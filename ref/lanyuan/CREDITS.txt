@@ -1,0 +1,5 @@
+commons_full.jpg | File:清華大學食堂 瀾園.jpg | 葉又嘉 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3A%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8%E9%A3%9F%E5%A0%82_%E7%80%BE%E5%9C%92.jpg
+thu_news_2022_mall_front.jpg, thu_news_2022_inside_market.jpg | https://www.tsinghua.edu.cn/info/2965/103409.htm | Tsinghua University news, 2022 | all rights reserved, reference only
+thu_news_2022_inside_ribbon.jpg | https://www.tsinghua.edu.cn/info/1177/98003.htm | Tsinghua University news, 2022-09 | reference only
+ysfw_card.* | https://www.tsinghua.edu.cn/ysfwzx/info/1004/1008.htm | 清华大学饮食服务中心 | reference only
+sv13_*.jpg | Baidu street view of the campus roads, taken 2013-09-05 | (c) Baidu, all rights reserved, reference only | views and elevations computed from the public panorama tiles (map.baidu.com), no login; panoramas: Lse1 01002200001309051142205005L, Lse3 01002200001309051142239325L, RL3 01002200001309051142152495L, RL4 01002200001309051142116975L, Lne2 01002200001309051142058165L, RLn2 01002200001309051141570895L, l3 01002200001309051305560565L

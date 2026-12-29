@@ -1,0 +1,77 @@
+gift2016_bench_back.jpg | https://www.tsinghua.org.cn/__local/6/1E/55/96CE059AEA6892F6C88324DEC1F_B18AA833_16A9A.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24010.htm
+gift2016_bench_backless.jpg | https://www.tsinghua.org.cn/__local/0/B8/6F/71B8B6E2F67D75054516548EEE8_8ADBB5BB_1681F.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24010.htm
+gift2016_plate.jpg | https://www.tsinghua.org.cn/__local/E/D5/A2/1E39C798E267CF70345727D8A3B_5F752592_B365.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24010.htm
+gift2016_map_all.jpg | https://www.tsinghua.org.cn/__local/C/10/E2/EABAA91F24EAF847F0BE29E71D6_D73D18F1_17914.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24010.htm
+gift2016_map_xicao_library.jpg | https://www.tsinghua.org.cn/__local/F/BC/A3/39A98E3DEBC7FF8A249D3B4DC45_C19FF2BE_11015.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24010.htm
+gift2016_map_qinghua_rd_east.jpg | https://www.tsinghua.org.cn/__local/F/AC/3A/562C78E8AF375838B8C94678B00_EAD9C673_14DF6.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24010.htm
+gift2016_map_union_river.jpg | https://www.tsinghua.org.cn/__local/C/FC/3F/5121CA15C727ACEC55581E048E2_66A9DA39_26C1A.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24010.htm
+gift2016_map_qinghua_rd_west.jpg | https://www.tsinghua.org.cn/__local/D/42/DC/BC640DF279E010336C4E9C3FBA2_96566FD9_F251.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24010.htm
+gift2015_plan_sites.jpg | https://www.tsinghua.org.cn/__local/4/1A/A7/FD4AFDB60C7298E19C88F231F02_ED689ECD_12475.gif?e=.gif | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/23998.htm
+gift2015_type_west_road.jpg | https://www.tsinghua.org.cn/__local/5/14/B0/C3B584DAB958E3DD85686D0FBFB_E199569F_278C9.gif?e=.gif | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/23998.htm
+gift2015_type_east_road.jpg | https://www.tsinghua.org.cn/__local/C/53/99/04A8D16FF957A74BF8802BB36C2_FDDAB2C5_22C69.gif?e=.gif | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/23998.htm
+gift2015_type_xicao_east.jpg | https://www.tsinghua.org.cn/__local/8/D3/CC/0AC0F06E00F9938B2D85FA1832E_AF7E7EDE_21631.gif?e=.gif | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/23998.htm
+gift2015_plate_100x300mm.jpg | https://www.tsinghua.org.cn/__local/3/48/B6/9CEF0B9B0705C0E803E467BB31D_8501F2DC_F457.gif?e=.gif | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/23998.htm
+gift2019_plate_on_wood.jpg | https://www.tsinghua.org.cn/__local/0/2E/D6/853EC744A8062D5096C31AB288C_D83E35F0_212AE.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/1954/21526.htm
+gift2019_seat_context.jpg | https://www.tsinghua.org.cn/__local/E/B8/1F/8F6A35F686E62ED57D9A6AF44CA_26320C61_37261.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/1954/21526.htm
+gift2019_map.jpg | https://www.tsinghua.org.cn/__local/D/59/55/AC5C167C19D226F8F7BACC3F583_FE0FCECC_1E2C5.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24083.htm
+g19_Wlou_curved_back.jpg | https://www.tsinghua.org.cn/__local/8/A5/58/863AFE2721DDDFE0B02F73DD342_6FC6FC36_10175.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24083.htm
+g19_Wlou_curved_flat.jpg | https://www.tsinghua.org.cn/__local/1/AF/D5/D6BE17AD0C144627285CAB4F654_E2C999FA_A7DE.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24083.htm
+g19_river2_tree_ring.jpg | https://www.tsinghua.org.cn/__local/7/04/86/8E92DCE9CBC31D0E4906A80B738_F2058010_C9A9.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24083.htm
+g19_zhishan_planter_seat.jpg | https://www.tsinghua.org.cn/__local/F/2A/44/BF25B3A88255B5F4FA8A815EA0E_A8249FFF_D4DD.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24083.htm
+g19_zhishan_brick_block.jpg | https://www.tsinghua.org.cn/__local/5/13/5B/2C6C388E3EC691A52AABD1B7FAD_6209AED5_888E.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24083.htm
+g19_dorm1-4_table_stools.jpg | https://www.tsinghua.org.cn/__local/9/A0/F0/F9FB8CE7FD9F7AE6BB4BA5595BF_BA8BC72F_8D37.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24083.htm
+g19_dorm1-4_curved.jpg | https://www.tsinghua.org.cn/__local/4/4F/D3/096F48BEBB67C0DC92E770F7D24_17D21F4D_72E6.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24083.htm
+g19_dorm1-4_long_L.jpg | https://www.tsinghua.org.cn/__local/2/43/94/439D8ACF1F864BAC16C7D4C923D_F545CD67_EA7E.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24083.htm
+g19_qingtong_granite.jpg | https://www.tsinghua.org.cn/__local/8/13/20/06BBBD5B4AC43B21436A9698D53_A9BC9241_88F7.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24083.htm
+g19_lvyuan_granite_ends.jpg | https://www.tsinghua.org.cn/__local/8/8C/BF/34DEC16F03694BDF17861C60942_89C8EE24_A8AC.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24083.htm
+g19_lvyuan_L.jpg | https://www.tsinghua.org.cn/__local/7/94/F6/074838E9826416978F9AA9F5F27_F7D39227_86E5.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24083.htm
+g19_lvyuan_wood_on_granite.jpg | https://www.tsinghua.org.cn/__local/B/28/93/1DC2500CA8D574ABDB58FC9BDC7_B4C32ABE_D00E.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24083.htm
+g19_mainW_round.jpg | https://www.tsinghua.org.cn/__local/5/D8/0E/7A3E0DBC95EE2BE9168C9E4D7B7_A0788310_B81D.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24083.htm
+g19_mainW_wood_block.jpg | https://www.tsinghua.org.cn/__local/8/BB/36/2D3F5EE7DFF04735B38C8169B14_6C37A2F1_B427.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24083.htm
+g19_mainW_deck_long.jpg | https://www.tsinghua.org.cn/__local/0/DA/38/E8C277488F58C811DBEE0708D4F_8C3CBCF2_F5F3.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24083.htm
+g19_mainW_curved.jpg | https://www.tsinghua.org.cn/__local/4/67/49/70994E0E7C46AC4BA34C0994049_2EEB9129_13687.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24083.htm
+g19_mainE_wave.jpg | https://www.tsinghua.org.cn/__local/0/7B/36/2D0D7B2A88C317708E57D58E5D8_D07745E1_C9EC.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24083.htm
+g19_mainE_ring_tree.jpg | https://www.tsinghua.org.cn/__local/5/51/F2/36A81A18D1842A812580D341A13_4A406965_AF77.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24083.htm
+g19_plate.jpg | https://www.tsinghua.org.cn/__local/8/8C/58/A7C42C0FC66A950084B832E62F2_A3148980_9CD7.jpg?e=.jpg | 清华校友总会 | visual reference only | https://www.tsinghua.org.cn/info/3251/24083.htm
+news19_mainE_wave.jpg | 清华新闻网 photo r_1555986103791 | visual reference only | https://www.tsinghua.edu.cn/info/1708/70290.htm
+news19_mainW_drums.jpg | 清华新闻网 photo r_1555986129481 | visual reference only | https://www.tsinghua.edu.cn/info/1708/70290.htm
+news19_mainW_blocks.jpg | 清华新闻网 photo r_1555987285744 | visual reference only | https://www.tsinghua.edu.cn/info/1708/70290.htm
+news19_qingtong_plaza.jpg | 清华新闻网 photo r_1555986240063 | visual reference only | https://www.tsinghua.edu.cn/info/1708/70290.htm
+news19_qingtong_theatre.jpg | 清华新闻网 photo r_1555986254227 | visual reference only | https://www.tsinghua.edu.cn/info/1708/70290.htm
+news19_shijilin_bench.jpg | 清华新闻网 photo r_1555986453377 | visual reference only | https://www.tsinghua.edu.cn/info/1708/70290.htm
+news19_dorm_table.jpg | 清华新闻网 photo r_1555986554825 | visual reference only | https://www.tsinghua.edu.cn/info/1708/70290.htm
+news19_Wlou_bins.jpg | 清华新闻网 photo r_1555986664346 | visual reference only | https://www.tsinghua.edu.cn/info/1708/70290.htm
+news19_qingtong_plan.jpg | 清华新闻网 photo qing_18 | visual reference only | https://www.tsinghua.edu.cn/info/1708/70290.htm
+news19_zhishan_road.jpg | 清华新闻网 photo r_1555986684059 | visual reference only | https://www.tsinghua.edu.cn/info/1708/70290.htm
+adopt2010_render_scene.jpg | 百年校庆 千椅流芳 PDF | https://sem.tsinghua.edu.cn/__local/D/37/BF/82A0766EDD5410B9CDCA4187CCA_022A08BE_3E623.pdf
+adopt2010_render_benches.jpg | 百年校庆 千椅流芳 PDF | https://sem.tsinghua.edu.cn/__local/D/37/BF/82A0766EDD5410B9CDCA4187CCA_022A08BE_3E623.pdf
+rest_area_tables_bin.jpg | File:Rest area in Tsinghua University.JPG | そらみみ (Soramimi) | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3ARest_area_in_Tsinghua_University.JPG
+qingrenpo_pergola_benches.jpg | File:清華大學情人坡.jpg | 葉又嘉 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3A%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8%E6%83%85%E4%BA%BA%E5%9D%A1.jpg
+yiting_pavilion_benches.jpg | File:清華大學一亭.jpg | 葉又嘉 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3A%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8%E4%B8%80%E4%BA%AD.jpg
+tables_stools_snow.jpg | File:清華桌椅雪景.jpg | 清華匿名學生 | CC0 | https://commons.wikimedia.org/wiki/File%3A%E6%B8%85%E8%8F%AF%E6%A1%8C%E6%A4%85%E9%9B%AA%E6%99%AF.jpg
+zijing_sculpture_park_bench.jpg | File:紫荊雕塑苑.jpg | 葉又嘉 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3A%E7%B4%AB%E8%8D%8A%E9%9B%95%E5%A1%91%E8%8B%91.jpg
+guanhetai_stone_seats.jpg | File:1937級清華校友紀念物觀荷臺.jpg | 葉又嘉 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3A1937%E7%B4%9A%E6%B8%85%E8%8F%AF%E6%A0%A1%E5%8F%8B%E7%B4%80%E5%BF%B5%E7%89%A9%E8%A7%80%E8%8D%B7%E8%87%BA.jpg
+hetangyuese_pavilion.jpg | File:荷塘月色亭.jpg | 葉又嘉 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3A%E8%8D%B7%E5%A1%98%E6%9C%88%E8%89%B2%E4%BA%AD.jpg
+wenting.jpg | File:清華大學聞亭.jpg | 葉又嘉 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3A%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8%E8%81%9E%E4%BA%AD.jpg
+ziqingting.jpg | File:自清亭.jpg | 葉又嘉 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3A%E8%87%AA%E6%B8%85%E4%BA%AD.jpg
+lawn_sw_bin.jpg | File:Grand hall and lawn of Tsinghua University.JPG | そらみみ (Soramimi) | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3AGrand_hall_and_lawn_of_Tsinghua_University.JPG
+lawn_south_plaza.jpg | File:Grand hall and lawn of Tsinghua University 2.JPG | そらみみ (Soramimi) | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3AGrand_hall_and_lawn_of_Tsinghua_University_2.JPG
+sundial_lawn.jpg | File:雨后的清华大礼堂和日晷.jpg | Shan Zhong | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File%3A%E9%9B%A8%E5%90%8E%E7%9A%84%E6%B8%85%E5%8D%8E%E5%A4%A7%E7%A4%BC%E5%A0%82%E5%92%8C%E6%97%A5%E6%99%B7.jpg
+main_mall_lawn_2024.jpg | File:Lawn of Tsinghua University (20240707143852).jpg | HoweyYuan | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3ALawn_of_Tsinghua_University_%2820240707143852%29.jpg
+main_mall_lawn.jpg | File:清華主樓前草坪.jpg | 葉又嘉 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3A%E6%B8%85%E8%8F%AF%E4%B8%BB%E6%A8%93%E5%89%8D%E8%8D%89%E5%9D%AA.jpg
+main_square_2021.jpg | File:清華大學主樓前廣場.jpg | 葉又嘉 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3A%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8%E4%B8%BB%E6%A8%93%E5%89%8D%E5%BB%A3%E5%A0%B4.jpg
+may4_plaza.jpg | File:清華大學五四青年廣場.jpg | 葉又嘉 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3A%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8%E4%BA%94%E5%9B%9B%E9%9D%92%E5%B9%B4%E5%BB%A3%E5%A0%B4.jpg
+xinqinghua_plaza.jpg | File:清華大學天大廣場.jpg | 葉又嘉 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3A%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8%E5%A4%A9%E5%A4%A7%E5%BB%A3%E5%A0%B4.jpg
+student_arcade.jpg | File:清華大學學生休閒長廊.jpg | 葉又嘉 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3A%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8%E5%AD%B8%E7%94%9F%E4%BC%91%E9%96%92%E9%95%B7%E5%BB%8A.jpg
+qingrenpo_lawn.jpg | File:Lawn of Tsinghua University.JPG | そらみみ (Soramimi) | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File%3ALawn_of_Tsinghua_University.JPG
+official_lawn_view.jpg | https://www.tsinghua.edu.cn/__local/4/08/64/830C8E47DF858F512AC2BF7A400_F226E486_A08D2.jpg | visual reference only | https://www.tsinghua.edu.cn/info/1183/94394.htm
+official_sundial_view.jpg | https://www.tsinghua.edu.cn/__local/5/5B/C4/98FEE8C43FB93B38365BF3CE3AF_AC088BFA_A649F.jpg | visual reference only | https://www.tsinghua.edu.cn/info/1183/94394.htm
+river_bridge_rail.jpg | https://www.tsinghua.edu.cn/_mediafile/qh2021b/publish/thunews/9658/20190429100816793425056/1556503939408.jpg | visual reference only | https://www.tsinghua.edu.cn/info/1708/70292.htm
+pavilion_granite_seats.jpg | https://www.tsinghua.edu.cn/_mediafile/qh2021b/publish/thunews/9658/20190429100816793425056/1556503976393.jpg | visual reference only | https://www.tsinghua.edu.cn/info/1708/70292.htm
+garden_plan.jpg | https://www.tsinghua.edu.cn/_mediafile/qh2021b/publish/thunews/9658/20190429100816793425056/1556504035364.jpg | visual reference only | https://www.tsinghua.edu.cn/info/1708/70292.htm
+river_garden_stone_steps.jpg | https://www.tsinghua.edu.cn/_mediafile/qh2021b/publish/thunews/9658/20190429100816793425056/1556504169994.jpg | visual reference only | https://www.tsinghua.edu.cn/info/1708/70292.htm
+bins_kiosk_community.jpg | https://www.tsinghua.edu.cn/_mediafile/qh2021b/publish/thunews/12199/20190426154245928966335/1558081045664.jpg | visual reference only | https://www.tsinghua.edu.cn/info/1708/70308.htm
+bins_wheelie_4colour.jpg | https://www.tsinghua.edu.cn/__local/C/39/20/B65F27088229E6DB69BAE1854F4_EF81A6AA_600E3.png | visual reference only | https://www.tsinghua.edu.cn/info/1685/69645.htm
+bins_wheelie_green.jpg | https://www.tsinghua.edu.cn/_mediafile/qh2021b/publish/thunews/12199/20190426154245928966335/1558081124750.jpg | visual reference only | https://www.tsinghua.edu.cn/info/1708/70308.htm
+gift2019_plate_closeup.jpg | https://xsg.tsinghua.edu.cn/__local/F/E3/F4/92B5C1D4E35B4A47ADC12D761F3_B84641B5_35798.jpg?e=.jpg | visual reference only | https://xsg.tsinghua.edu.cn/info/1003/1171.htm
+bins_library_indoor.jpg | https://www.bjjjxy.cn/Uploads/image/20180525/1527250271217253.jpg | visual reference only | https://www.bjjjxy.cn/news/32_17

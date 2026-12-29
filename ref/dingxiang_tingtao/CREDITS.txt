@@ -1,0 +1,22 @@
+Reference only: nothing here is used as a texture or shipped with the model. Text on these pages was read as data.
+
+Not free (all rights reserved by the publisher or photographer named on the page):
+tt_zhihu*            https://zhuanlan.zhihu.com/p/27555040
+tt_sohu2017*         https://www.sohu.com/a/211631975_100011470
+tt_thepaper*         https://m.thepaper.cn/baijiahao_12532049
+tt_tcj*, dx_tcj*     https://www.thechinajourney.com/tsinghua-university/   (The China Journey)
+wx_zaobao2025*       https://www.zaobao.com.sg/news/china/story20250915-7516423   (联合早报)
+dx_in1*              https://www.tsinghua.edu.cn/info/1177/25804.htm   (清华大学)
+dx_in2*              https://www.tsinghua.edu.cn/info/1685/95775.htm   (清华大学)
+dx_in3*              https://zhuanlan.zhihu.com/p/700997760
+tt_in1*              https://www.zhihu.com/question/326872983
+tt_in2*              https://yuanqing.sem.tsinghua.edu.cn/sem30/info/1003/1016.htm
+tt_logo*             https://www.tsinghua.edu.cn/ysfwzx/info/1004/1007.htm   (清华大学饮食服务中心)
+mianba_baike*        https://baike.baidu.com/item/清青面吧/14238183   (百度百科)
+bp_*                 Baidu Maps street view, 10 and 20 September 2013, (c) Baidu; read with research/bpano.py
+
+Wikimedia Commons, already in the project (author and licence in the credits file of their folder):
+ref/bld_student/清華大學聽濤園.jpg, Dingxiangyuan_Restaurant*.JPG, 清華大學丁香園.jpg, 聞馨園.jpg, 清华大学宁斋.jpg
+ref/c_north/Tingtaoyuan_Restaurant*.jpg, Haidian_Beijing_China_-_panoramio_251_.jpg
+
+research/sat.jpg     satellite picture used for roofs (Esri World Imagery)

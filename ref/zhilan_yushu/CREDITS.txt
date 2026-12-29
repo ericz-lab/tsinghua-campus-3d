@@ -1,0 +1,20 @@
+Reference photos of 玉树园餐厅 and 芝兰园餐厅. Used only to measure and compare, never as textures and not published with the model.
+Fetched with a generic User-Agent (campus-research/1.0), no login.
+
+yushu_2020_full.jpg    葉又嘉, 2020-11-03, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:清華大學玉樹園餐廳.jpg
+zhilan_2020_full.jpg   葉又嘉, 2020-11-03, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:清華大學芝蘭園餐廳.jpg
+bjd2026_a.jpg          芝兰园, April 2026, 北京日报, all rights reserved, https://static.bjd.com.cn/dams-res/editing/image/202604/16/69e05ef1d5de9d6dced7de07.jpg
+bjd2026_b.jpg          玉树园, April 2026, 北京日报, all rights reserved, https://static.bjd.com.cn/dams-res/editing/image/202604/16/69e05ef1d5de3dc1288d744e.jpg
+                       page of both: https://xinwen.bjd.com.cn/content/s69e06299e4b0687a28941acd.html
+paper2021_zhilan.jpg   澎湃号, 2021, all rights reserved, https://imagepphcloud.thepaper.cn/pph/image/130/0/80.jpg
+paper2021_yushu.jpg    澎湃号, 2021, all rights reserved, https://imagepphcloud.thepaper.cn/pph/image/130/0/98.jpg ; page of both: https://m.thepaper.cn/baijiahao_12532049
+sohu2018_zhilan.jpg    搜狐号, August 2018, all rights reserved, http://5b0988e595225.cdn.sohucs.com/images/20180823/a0294c6dd9784a569a6fbba88d8d791e.jpeg
+sohu2018_yushu.jpg     搜狐号, August 2018, all rights reserved, http://5b0988e595225.cdn.sohucs.com/images/20180823/b38ba2b2bb30407587570ea6b07ae667.jpeg ; page of both: https://www.sohu.com/a/249684038_176416
+sina2012_3.jpg         芝兰园 from the south-west, February 2012, blog 此时此刻100, all rights reserved, https://blog.sina.com.cn/s/blog_6cbe19b10102dusr.html
+sina2012_9.jpg         dining room, same page
+sina2012_10.jpg        玉树园, same page
+sina2012_13.jpg        inside the glass bridge, same page
+thu2010_yushu_door.jpg door of 玉树园, 清华大学 news page of 2014-09-26, all rights reserved, https://www.tsinghua.edu.cn/info/1178/31580.htm
+draw2026_a.jpg, draw2026_b.jpg   drawings, 2026-04-16, all rights reserved, https://news.qq.com/rain/a/20260416A03TAF00
+
+Text only: https://www.tsinghua.edu.cn/ysfwzx/info/1004/1007.htm to 1009.htm (two storeys, about 2500 m2 each), https://www.tsinghua.edu.cn/info/2011/78148.htm (architects of the quarter: 同济大学建筑设计研究院)

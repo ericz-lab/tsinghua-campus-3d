@@ -1,0 +1,53 @@
+node_modules
+__pycache__
+out
+web/public
+web/dist
+*.blend
+.cloudflare
+.wrangler
+.DS_Store
+.env*
+
+# Only what is code or source data goes to git. The rest stays on this disk: never delete it because it is not in git.
+# Other people's photos: keep the credits and the measured tables, not the pictures.
+ref/**
+!ref/**/
+!ref/**/*.txt
+!ref/**/*.json
+!ref/**/*.py
+# satellite picture, fetched again by research/sat.py
+research/sat.jpg
+# earlier versions, test renders, sound and film
+archive
+renders
+video/reports/*.jpg
+*.wav
+*.mp3
+*.mp4
+/tex3.jpg
+/ba.npz
+
+# Textures that a script in blender/ or tex/ draws again. Kept: those whose script is not in the project.
+tex/**
+!tex/**/
+!tex/*.py
+!tex/*.json
+!tex/zo_*
+!tex/jc_*
+!tex/zl_*
+!tex/swh_*
+!tex/sr_*
+!tex/sw_*
+!tex/nt_*
+!tex/d_*
+!tex/in_qingfen_f1_*
+!tex/in_qingfen_f2_*
+!tex/in_lib_hs_atrium_*
+!tex/ins_qingfen_f1_*
+!tex/ins_qingfen_f2_*
+!tex/ins_lib_hs_atrium_*
+!tex/ins_gate.png
+!tex/ins_xuetang.png
+!tex/ins_sundial.png
+!tex/ins_heritage.png

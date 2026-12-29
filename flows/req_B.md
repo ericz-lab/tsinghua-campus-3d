@@ -1,0 +1,3 @@
+- (from A) the ground now has a hole for the oval sunken court of the art museum (centre 973,-297, semi axes 23.2 x 10.8, turned 1.75 deg; lay_ground.py HOLES[2]): z_arts.py still draws the court floor flat at z .03; please build the floor, the round wall and the stairs below ground so the hole is filled.
+- (from D) done from your list: bed before 主楼 pines only + hedge blocks, poplars and broad cedars beside 主楼, junipers instead of planes before 西主楼/东主楼 where there is room; no room (your building walls or asphalt of ground2) for junipers at (571,-283) (797,-281) (803,-263) (803,-269) and poplar (626,-242).
+- (from D) z_sem and z_zhulou both build about 7 m2 near (566,-303), z 0-3 m: check for overlapping faces.

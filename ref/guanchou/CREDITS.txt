@@ -1,0 +1,16 @@
+Reference only. These pictures were used to measure and to compare; none of them is used as a texture and none is published.
+
+sv13_*.jpg   Baidu street view, taken 2013-09-20, (c) Baidu, all rights reserved. Views computed with research/bdpano.py from the public panorama tiles, no login. The file name gives the side and northing (or position) of the camera and the heading.
+             e344 010022000013092009 15129685F, e328 ..15171575F, e320 ..15193475F, e312 ..15215355F, e353 ..15107795F, e376 ..15041555F, e384 ..15012115F, e297 ..15259175F, e288 ..15280395F, e281 ..15301585F, ne392 ..14580275F, ne400 ..14535475F,
+             n402 ..13259145F, n401w164 ..13184335F, w285 ..11054445F, w292 ..11084435F, w301 ..11120785F, w317 ..11178205F, w325 ..11208785F, w334 ..11236485F, w350 ..11288755F, w366 ..11341305F (".." = 010022000013092009)
+web_zhihu_south_east.jpg, web_zhihu_e.jpg   https://zhuanlan.zhihu.com/p/485977344 , ThuAd清筑设计教育, all rights reserved
+web_zhihu_winter_se.jpg     https://zhuanlan.zhihu.com/p/1917372775787660669 , 原本建环, all rights reserved
+web_sohu2019_se_winter.jpg  https://www.sohu.com/a/339241342_120313868 , photographer not named, all rights reserved
+web_sohu2018_e.jpg          https://www.sohu.com/a/249684038_176416 , photographer not named, all rights reserved
+web_sohu2018_e2.jpg         https://www.sohu.com/a/228278279_100148465 , photographer not named, all rights reserved
+web_sina2019_se.jpg         https://k.sina.cn/ article_7054766337 , photographer not named, all rights reserved
+web_zaobao2024_se.jpg       https://www.zaobao.com.sg/ story20241026-5249208 , 联合早报, all rights reserved
+web_chinajourney2025_e.jpg  https://www.thechinajourney.com/tsinghua-university , photographer not named, all rights reserved
+web_buluoquan2024_e.jpg     https://buluoquan.cn/2024/04/01 , photographer not named, all rights reserved
+web_zhulong2008_e.jpg       https://bbs.zhulong.com detail10024780 (2008), photographer not named, all rights reserved
+Also used: ref/bld_student/清華大學萬人食堂_观畴园.jpg, Wikimedia Commons, 葉又嘉, CC BY-SA 4.0

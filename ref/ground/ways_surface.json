@@ -1,0 +1,9542 @@
+{
+"22799951": {
+"surface": "ASPH_MAIN",
+"basis": "seen",
+"name": "清华路",
+"c": [
+-208.6,
+-381.5
+]
+},
+"22799956": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+327.1,
+892.9
+]
+},
+"23426857": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+167.1,
+827.5
+]
+},
+"24691208": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+490.3,
+868.1
+]
+},
+"28416144": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+703.3,
+-784.8
+]
+},
+"28440872": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+721.4,
+-813.6
+]
+},
+"32954637": {
+"surface": "TURF_ART",
+"basis": "seen",
+"name": "清华附中操场",
+"c": [
+-221.8,
+695.2
+]
+},
+"32954651": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-42.9,
+347.0
+]
+},
+"32954656": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+398.7,
+110.1
+]
+},
+"32954667": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+30.1,
+896.9
+]
+},
+"32954671": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-212.1,
+884.3
+]
+},
+"32954674": {
+"surface": "FIELD_EAST",
+"basis": "seen",
+"name": "东大操场",
+"c": [
+671.2,
+222.8
+]
+},
+"32954685": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+12.2,
+446.5
+]
+},
+"32954719": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+178.6,
+-859.2
+]
+},
+"32954774": {
+"surface": "ASPH_OLD",
+"basis": "osm",
+"name": "residential",
+"c": [
+67.9,
+-658.6
+]
+},
+"32954781": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+256.0,
+-819.0
+]
+},
+"32954848": {
+"surface": "FIELD_WEST",
+"basis": "seen",
+"name": "西大操场",
+"c": [
+-173.5,
+148.9
+]
+},
+"32954864": {
+"surface": "FIELD_ZIJING",
+"basis": "seen",
+"name": "紫荆操场",
+"c": [
+433.2,
+692.2
+]
+},
+"32954897": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+157.5,
+-233.0
+]
+},
+"33431777": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+-591.5,
+-330.9
+]
+},
+"33431799": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "cycleway",
+"c": [
+-392.9,
+-119.4
+]
+},
+"33431801": {
+"surface": "CONC_ROAD",
+"basis": "osm partial",
+"name": "熙春路",
+"c": [
+-233.0,
+-198.4
+]
+},
+"33431808": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "绿园",
+"c": [
+-529.4,
+-324.4
+]
+},
+"33431812": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+-566.0,
+-211.0
+]
+},
+"33431830": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-270.0,
+-126.5
+]
+},
+"33431916": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-150.5,
+-164.3
+]
+},
+"33432006": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+-357.6,
+-0.0
+]
+},
+"33432010": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-137.4,
+272.6
+]
+},
+"33432085": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "照澜院商业街",
+"c": [
+25.6,
+-549.1
+]
+},
+"33432093": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+90.2,
+-554.0
+]
+},
+"33432094": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-121.5,
+-507.7
+]
+},
+"33432105": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+70.1,
+-454.2
+]
+},
+"33457009": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-431.4,
+-120.8
+]
+},
+"33457218": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-647.0,
+-294.2
+]
+},
+"33457231": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-676.0,
+-331.6
+]
+},
+"42364942": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+222.0,
+-544.1
+]
+},
+"42415984": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+997.0,
+-513.2
+]
+},
+"42943110": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+1004.1,
+-364.4
+]
+},
+"42943114": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+843.0,
+-517.9
+]
+},
+"46426199": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+178.3,
+-946.4
+]
+},
+"79696975": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+9.9,
+753.5
+]
+},
+"79696976": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+224.7,
+870.1
+]
+},
+"79696977": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+250.6,
+848.0
+]
+},
+"79696981": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+395.3,
+896.0
+]
+},
+"79696982": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+212.8,
+755.1
+]
+},
+"79696983": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+125.4,
+736.8
+]
+},
+"79697524": {
+"surface": "ASPH_MAIN",
+"basis": "seen",
+"name": "新民路",
+"c": [
+521.3,
+149.3
+]
+},
+"79699799": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+619.5,
+702.2
+]
+},
+"79699800": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+639.8,
+754.6
+]
+},
+"79793754": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-106.1,
+733.9
+]
+},
+"79816912": {
+"surface": "COURT_TENNIS_OLD",
+"basis": "seen",
+"name": "紫荆网球场",
+"c": [
+565.9,
+753.5
+]
+},
+"80318965": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+106.0,
+423.8
+]
+},
+"80318967": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-42.0,
+53.1
+]
+},
+"80318969": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+117.7,
+50.4
+]
+},
+"80318970": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+238.9,
+93.2
+]
+},
+"80318971": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-27.4,
+-81.0
+]
+},
+"80318974": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+38.6,
+-71.2
+]
+},
+"80318976": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+266.2,
+103.6
+]
+},
+"80319115": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-16.7,
+87.5
+]
+},
+"80319173": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-718.0,
+134.6
+]
+},
+"80319175": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+-574.9,
+-100.4
+]
+},
+"80319244": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-118.4,
+58.7
+]
+},
+"80320173": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+688.9,
+-121.1
+]
+},
+"80320283": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+697.0,
+-749.5
+]
+},
+"80320285": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+724.3,
+-748.5
+]
+},
+"80320288": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+755.8,
+-251.4
+]
+},
+"80320305": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "cycleway",
+"c": [
+694.3,
+-335.6
+]
+},
+"80342127": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+384.7,
+465.4
+]
+},
+"80342198": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+395.0,
+1005.2
+]
+},
+"80343073": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+415.2,
+-154.4
+]
+},
+"80343075": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+406.9,
+-39.6
+]
+},
+"80716321": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-2.4,
+221.2
+]
+},
+"80716322": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+58.3,
+225.9
+]
+},
+"80716324": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "北院",
+"c": [
+104.0,
+199.4
+]
+},
+"80716980": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+-3.7,
+27.5
+]
+},
+"80716984": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+248.4,
+-121.5
+]
+},
+"80717412": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+684.0,
+-6.7
+]
+},
+"80717418": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+606.3,
+113.0
+]
+},
+"80717420": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "service",
+"c": [
+721.7,
+-62.6
+]
+},
+"80813645": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "灵璧石广场",
+"c": [
+632.1,
+-67.5
+]
+},
+"80813781": {
+"surface": "COURT_NAVY",
+"basis": "seen",
+"name": "网球场",
+"c": [
+560.4,
+63.4
+]
+},
+"80917088": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+364.2,
+855.7
+]
+},
+"80917648": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "residential",
+"c": [
+377.3,
+650.7
+]
+},
+"81093129": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+91.3,
+484.0
+]
+},
+"81093130": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+168.9,
+579.1
+]
+},
+"81140535": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+324.9,
+186.0
+]
+},
+"81245409": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+602.7,
+78.0
+]
+},
+"81813447": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "pedestrian",
+"c": [
+3.5,
+-46.5
+]
+},
+"81813448": {
+"surface": "GRANITE_AXIS",
+"basis": "seen",
+"name": "pedestrian",
+"c": [
+690.6,
+-282.5
+]
+},
+"82607864": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+175.5,
+623.8
+]
+},
+"83687716": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+79.3,
+142.5
+]
+},
+"83688124": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-22.7,
+146.7
+]
+},
+"83688125": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+37.1,
+97.0
+]
+},
+"83688126": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-18.7,
+113.1
+]
+},
+"83688578": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+795.1,
+712.3
+]
+},
+"83688579": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+836.2,
+663.7
+]
+},
+"83688580": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+745.0,
+770.2
+]
+},
+"83688581": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+696.3,
+825.0
+]
+},
+"83688582": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+652.5,
+874.8
+]
+},
+"83688585": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+113.9,
+758.6
+]
+},
+"83688586": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+179.5,
+762.9
+]
+},
+"83688587": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+176.1,
+776.2
+]
+},
+"83688734": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+102.1,
+28.6
+]
+},
+"83688766": {
+"surface": "CONC_ROAD",
+"basis": "osm",
+"name": "cycleway",
+"c": [
+-86.7,
+370.1
+]
+},
+"83689276": {
+"surface": "ASPH_MAIN",
+"basis": "assumed",
+"name": "明德路",
+"c": [
+831.4,
+171.5
+]
+},
+"83689302": {
+"surface": "ASPH_MAIN",
+"basis": "osm",
+"name": "日新路",
+"c": [
+648.1,
+-685.1
+]
+},
+"83689619": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-374.1,
+-26.5
+]
+},
+"83689877": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+299.8,
+-91.6
+]
+},
+"83689878": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+337.6,
+-142.9
+]
+},
+"83690608": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+315.9,
+-91.1
+]
+},
+"83690609": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+364.5,
+-89.0
+]
+},
+"83690611": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+691.9,
+-257.1
+]
+},
+"83785675": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-22.7,
+-607.4
+]
+},
+"83787060": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+628.1,
+-623.5
+]
+},
+"83787825": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+350.7,
+267.1
+]
+},
+"83789612": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "footway",
+"c": [
+440.0,
+215.1
+]
+},
+"83789613": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "footway",
+"c": [
+390.4,
+272.5
+]
+},
+"83789616": {
+"surface": "COURT_PINK",
+"basis": "seen",
+"name": "东操篮球场",
+"c": [
+552.1,
+264.6
+]
+},
+"83789639": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-5.3,
+-297.0
+]
+},
+"83789640": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+6.5,
+-296.5
+]
+},
+"83789644": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-1.9,
+-237.3
+]
+},
+"83799289": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+175.0,
+34.0
+]
+},
+"83799291": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+205.9,
+60.2
+]
+},
+"83799292": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+232.9,
+100.7
+]
+},
+"83800915": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-24.7,
+745.0
+]
+},
+"83800916": {
+"surface": "ASPH_MAIN",
+"basis": "assumed",
+"name": "紫荆路",
+"c": [
+62.4,
+692.0
+]
+},
+"83800920": {
+"surface": "ASPH_MAIN",
+"basis": "assumed",
+"name": "近春路",
+"c": [
+-486.3,
+-235.4
+]
+},
+"83805332": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+495.7,
+-407.4
+]
+},
+"83810690": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-83.6,
+326.0
+]
+},
+"83810726": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+-62.3,
+363.8
+]
+},
+"83892407": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "cycleway",
+"c": [
+171.7,
+143.3
+]
+},
+"83892440": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+93.5,
+349.6
+]
+},
+"83892620": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+209.0,
+355.2
+]
+},
+"83892623": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+172.9,
+474.6
+]
+},
+"83892624": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+79.0,
+446.8
+]
+},
+"83892637": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+192.7,
+546.3
+]
+},
+"83892648": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+125.9,
+840.3
+]
+},
+"83892649": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+364.6,
+933.4
+]
+},
+"83892761": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+685.4,
+-337.5
+]
+},
+"83892762": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+703.8,
+-337.0
+]
+},
+"83892763": {
+"surface": "COURT_BLUE_BB",
+"basis": "seen",
+"name": "紫荆篮球场",
+"c": [
+547.7,
+661.1
+]
+},
+"83892764": {
+"surface": "COURT_BLUE_BB",
+"basis": "seen",
+"name": "紫荆篮球场",
+"c": [
+661.6,
+744.5
+]
+},
+"83979946": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+51.0,
+-200.4
+]
+},
+"83980122": {
+"surface": "PLAZA_LAWN_S",
+"basis": "seen",
+"name": "service",
+"c": [
+-1.4,
+-188.6
+]
+},
+"83990422": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+72.7,
+-216.7
+]
+},
+"83990423": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+64.8,
+-225.5
+]
+},
+"83990424": {
+"surface": "COBBLE",
+"basis": "osm",
+"name": "service",
+"c": [
+117.9,
+-234.8
+]
+},
+"83990868": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+194.3,
+123.1
+]
+},
+"83995200": {
+"surface": "CONC_ROAD",
+"basis": "osm",
+"name": "cycleway",
+"c": [
+189.9,
+-23.5
+]
+},
+"84110345": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+28.4,
+318.2
+]
+},
+"84110348": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+29.9,
+284.0
+]
+},
+"84110349": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-10.3,
+316.4
+]
+},
+"84112026": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-14.9,
+383.0
+]
+},
+"84112030": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+65.9,
+319.0
+]
+},
+"84112108": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+23.0,
+389.1
+]
+},
+"84112113": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+60.8,
+387.6
+]
+},
+"84112802": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-179.9,
+296.6
+]
+},
+"84273675": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-415.1,
+185.2
+]
+},
+"84273676": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-406.7,
+70.5
+]
+},
+"84273677": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "pitch",
+"c": [
+-450.5,
+16.7
+]
+},
+"84273684": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-317.8,
+117.2
+]
+},
+"84273708": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "cycleway",
+"c": [
+10.7,
+593.3
+]
+},
+"84273822": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "近春园",
+"c": [
+-385.1,
+-196.7
+]
+},
+"84273823": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-495.4,
+-264.8
+]
+},
+"84273824": {
+"surface": "GRANITE_PINK",
+"basis": "seen",
+"name": "莲桥",
+"c": [
+-316.9,
+-230.7
+]
+},
+"84273825": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-300.0,
+-248.2
+]
+},
+"84273935": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-407.4,
+-280.1
+]
+},
+"84273938": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-352.2,
+-193.5
+]
+},
+"84273940": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-387.9,
+-207.8
+]
+},
+"84273943": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-385.8,
+-178.4
+]
+},
+"84273954": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-220.8,
+3.6
+]
+},
+"84273966": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+-210.4,
+6.2
+]
+},
+"84273967": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-132.1,
+16.6
+]
+},
+"84274081": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-313.8,
+-53.0
+]
+},
+"84274082": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-303.9,
+-91.9
+]
+},
+"84274102": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-287.8,
+-187.2
+]
+},
+"84335917": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+218.9,
+-102.0
+]
+},
+"84336744": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "近春园遗址",
+"c": [
+-356.5,
+-277.3
+]
+},
+"84512738": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+204.5,
+185.2
+]
+},
+"84533375": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-489.0,
+-103.0
+]
+},
+"84618635": {
+"surface": "COURT_PINK",
+"basis": "seen",
+"name": "东操排球场",
+"c": [
+550.9,
+301.2
+]
+},
+"84619946": {
+"surface": "COURT_PINK",
+"basis": "seen",
+"name": "东操篮球场",
+"c": [
+555.8,
+175.0
+]
+},
+"84619947": {
+"surface": "COURT_PINK",
+"basis": "seen",
+"name": "东操排球场",
+"c": [
+557.3,
+138.6
+]
+},
+"84629746": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "garden",
+"c": [
+118.9,
+337.1
+]
+},
+"84644274": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+188.2,
+773.1
+]
+},
+"84652146": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+128.8,
+499.2
+]
+},
+"84652154": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+620.5,
+50.8
+]
+},
+"84727244": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+29.1,
+88.8
+]
+},
+"84727247": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-50.8,
+591.9
+]
+},
+"84727250": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+7.7,
+64.4
+]
+},
+"84727251": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+31.3,
+56.1
+]
+},
+"84832395": {
+"surface": "TRACK_RED",
+"basis": "seen",
+"name": "东区体育馆",
+"c": [
+597.9,
+219.4
+]
+},
+"85379548": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+142.0,
+-48.1
+]
+},
+"85379549": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+128.5,
+-86.5
+]
+},
+"85379552": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+85.2,
+-102.7
+]
+},
+"85379555": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+106.4,
+-167.2
+]
+},
+"85379558": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+83.9,
+-84.7
+]
+},
+"85553387": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+463.1,
+-558.2
+]
+},
+"105255750": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+407.3,
+-97.3
+]
+},
+"105430049": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+991.0,
+-89.3
+]
+},
+"105430050": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+943.5,
+-13.9
+]
+},
+"105431231": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "service",
+"c": [
+761.6,
+230.1
+]
+},
+"105431232": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+560.3,
+117.9
+]
+},
+"121511479": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+384.3,
+-1117.1
+]
+},
+"121904052": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-731.7,
+-325.5
+]
+},
+"122100021": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+380.7,
+-1123.1
+]
+},
+"122100024": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+392.7,
+-1122.4
+]
+},
+"122100025": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+388.4,
+-1117.0
+]
+},
+"158134857": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+1040.8,
+166.4
+]
+},
+"159456929": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+970.0,
+166.4
+]
+},
+"159456930": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+877.9,
+228.9
+]
+},
+"226621262": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+326.1,
+-983.7
+]
+},
+"226623271": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-89.3,
+413.9
+]
+},
+"226623654": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+179.0,
+512.4
+]
+},
+"226623673": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+77.9,
+575.0
+]
+},
+"226623707": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "garden",
+"c": [
+39.2,
+696.7
+]
+},
+"226624056": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "世纪林",
+"c": [
+750.2,
+543.1
+]
+},
+"226624453": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "紫荆雕塑苑",
+"c": [
+673.0,
+646.6
+]
+},
+"226625386": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-327.8,
+-565.8
+]
+},
+"226625491": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-90.4,
+-997.8
+]
+},
+"226626073": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+398.1,
+391.5
+]
+},
+"226626259": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+455.3,
+395.4
+]
+},
+"226626541": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+190.2,
+-95.5
+]
+},
+"226628306": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+158.0,
+-399.2
+]
+},
+"226628307": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+227.7,
+-457.5
+]
+},
+"226633273": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+266.2,
+-591.8
+]
+},
+"226633384": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+264.9,
+-549.8
+]
+},
+"226633385": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+207.3,
+-501.3
+]
+},
+"226633386": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+139.0,
+-543.4
+]
+},
+"226633489": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+2.1,
+-319.0
+]
+},
+"226666774": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+189.8,
+567.8
+]
+},
+"226666840": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-451.4,
+41.4
+]
+},
+"226666861": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "牡丹园",
+"c": [
+-389.4,
+-91.8
+]
+},
+"226666912": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-133.5,
+-54.1
+]
+},
+"226667028": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-328.2,
+290.8
+]
+},
+"226667036": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+-276.6,
+184.3
+]
+},
+"226667097": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-409.9,
+108.4
+]
+},
+"226667115": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+26.0,
+352.9
+]
+},
+"226667861": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+583.6,
+-517.2
+]
+},
+"226667881": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+780.4,
+-419.0
+]
+},
+"226667895": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+884.5,
+-497.2
+]
+},
+"226667896": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+890.8,
+-558.6
+]
+},
+"226668053": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-144.1,
+-262.6
+]
+},
+"226669473": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+27.3,
+-504.4
+]
+},
+"226669474": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+47.5,
+-593.1
+]
+},
+"226669477": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-3.9,
+-600.3
+]
+},
+"226671264": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+84.4,
+-839.0
+]
+},
+"226671305": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+10.3,
+-724.3
+]
+},
+"226671309": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+76.3,
+-388.2
+]
+},
+"226671474": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "轮滑场",
+"c": [
+-66.7,
+-793.3
+]
+},
+"226681865": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-332.3,
+-517.9
+]
+},
+"226681985": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+-507.7,
+-213.9
+]
+},
+"226682597": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-628.7,
+-229.3
+]
+},
+"226682598": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-678.0,
+-234.2
+]
+},
+"226682704": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-648.6,
+-340.1
+]
+},
+"226683049": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+329.5,
+684.9
+]
+},
+"226683055": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+286.5,
+715.9
+]
+},
+"226683465": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+453.6,
+362.8
+]
+},
+"226683496": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+479.5,
+190.4
+]
+},
+"226683504": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "footway",
+"c": [
+481.1,
+155.8
+]
+},
+"226683515": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+477.1,
+246.4
+]
+},
+"226683520": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+476.5,
+275.5
+]
+},
+"226683523": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+394.7,
+238.7
+]
+},
+"226683580": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+396.4,
+147.0
+]
+},
+"226683652": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-275.1,
+266.3
+]
+},
+"226683663": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-269.1,
+84.1
+]
+},
+"226683926": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "garden",
+"c": [
+234.3,
+180.4
+]
+},
+"226683999": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-121.2,
+785.8
+]
+},
+"226936184": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "pitch",
+"c": [
+12.9,
+-856.6
+]
+},
+"226936263": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+213.2,
+-405.4
+]
+},
+"226936279": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-386.5,
+62.0
+]
+},
+"226936281": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-378.5,
+25.1
+]
+},
+"226936422": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+19.6,
+663.8
+]
+},
+"226936423": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "pedestrian",
+"c": [
+139.3,
+960.3
+]
+},
+"226936427": {
+"surface": "LAWN",
+"basis": "assumed",
+"name": "grassland",
+"c": [
+106.8,
+844.6
+]
+},
+"226936428": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+47.6,
+618.8
+]
+},
+"226936537": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+-102.1,
+672.6
+]
+},
+"226936543": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+-99.3,
+627.2
+]
+},
+"226936544": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+-96.5,
+580.5
+]
+},
+"226936545": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+-93.6,
+535.5
+]
+},
+"226936547": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "park",
+"c": [
+221.7,
+653.9
+]
+},
+"226936619": {
+"surface": "BASEBALL",
+"basis": "seen",
+"name": "东棒垒球场",
+"c": [
+794.3,
+249.9
+]
+},
+"226936628": {
+"surface": "COURT_TENNIS_BLUE",
+"basis": "seen",
+"name": "pitch",
+"c": [
+799.3,
+70.2
+]
+},
+"226936640": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+743.7,
+61.2
+]
+},
+"409380281": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+-277.5,
+-875.7
+]
+},
+"444002583": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+489.1,
+-69.5
+]
+},
+"444437590": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-596.4,
+38.3
+]
+},
+"444437781": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-355.1,
+-60.3
+]
+},
+"444438217": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-396.1,
+-66.0
+]
+},
+"444438503": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+-437.7,
+-66.7
+]
+},
+"444438542": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-459.4,
+-68.4
+]
+},
+"444438659": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-388.6,
+-89.3
+]
+},
+"444438693": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-402.4,
+-90.9
+]
+},
+"444439966": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+208.1,
+414.8
+]
+},
+"478768390": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+3.2,
+168.5
+]
+},
+"479392036": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+624.4,
+-168.3
+]
+},
+"515228750": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "pitch",
+"c": [
+-259.3,
+206.0
+]
+},
+"544171509": {
+"surface": "ASPH_MAIN",
+"basis": "seen",
+"name": "至善路",
+"c": [
+606.4,
+320.0
+]
+},
+"544329107": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "清华大学研究生共青园",
+"c": [
+323.2,
+140.5
+]
+},
+"659826162": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-183.9,
+-108.9
+]
+},
+"659826163": {
+"surface": "WATER",
+"basis": "osm",
+"name": "水木清华池",
+"c": [
+-153.8,
+-37.7
+]
+},
+"742183489": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+115.9,
+886.8
+]
+},
+"742183490": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+39.3,
+755.3
+]
+},
+"742507066": {
+"surface": "COURT_TENNIS_OLD",
+"basis": "seen",
+"name": "紫荆网球场",
+"c": [
+611.0,
+686.3
+]
+},
+"742507067": {
+"surface": "COURT_BLUE_BB",
+"basis": "seen",
+"name": "紫荆篮球场",
+"c": [
+579.3,
+715.3
+]
+},
+"742507068": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+371.2,
+754.6
+]
+},
+"743191138": {
+"surface": "ASPH_MAIN",
+"basis": "seen",
+"name": "新民路",
+"c": [
+497.5,
+694.9
+]
+},
+"743191139": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+800.4,
+129.4
+]
+},
+"743191140": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+550.9,
+203.8
+]
+},
+"743191141": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+549.6,
+235.1
+]
+},
+"743191142": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+587.1,
+122.4
+]
+},
+"743191143": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+583.6,
+225.3
+]
+},
+"743191145": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+592.4,
+944.3
+]
+},
+"743191146": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+482.9,
+898.3
+]
+},
+"743191147": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+487.6,
+881.8
+]
+},
+"743191148": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+496.6,
+835.3
+]
+},
+"743191149": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+494.1,
+852.8
+]
+},
+"743191150": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+210.2,
+876.5
+]
+},
+"743191151": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+257.5,
+830.7
+]
+},
+"743191152": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+132.3,
+724.9
+]
+},
+"743191153": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+223.1,
+734.4
+]
+},
+"743191154": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+152.8,
+683.4
+]
+},
+"743595589": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "cycleway",
+"c": [
+725.2,
+-520.1
+]
+},
+"743595590": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "cycleway",
+"c": [
+674.8,
+-523.0
+]
+},
+"743595596": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+159.6,
+-65.3
+]
+},
+"743595599": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+331.2,
+622.8
+]
+},
+"743595600": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+281.3,
+646.5
+]
+},
+"743595604": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+375.1,
+843.0
+]
+},
+"743595605": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+356.7,
+841.7
+]
+},
+"743595606": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+368.4,
+811.3
+]
+},
+"743595607": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+289.2,
+796.7
+]
+},
+"743595608": {
+"surface": "ASPH_MAIN",
+"basis": "assumed",
+"name": "紫荆路",
+"c": [
+284.7,
+611.6
+]
+},
+"743595609": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+123.9,
+774.4
+]
+},
+"743595610": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+175.0,
+936.2
+]
+},
+"743595611": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+400.7,
+764.6
+]
+},
+"743595613": {
+"surface": "CONC_ROAD",
+"basis": "seen near y=10; asphalt N of y=270 in 2015",
+"name": "学堂路",
+"c": [
+300.2,
+-159.5
+]
+},
+"743595618": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "东操小岩壁",
+"c": [
+594.8,
+311.7
+]
+},
+"743595619": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "世纪林",
+"c": [
+785.6,
+391.7
+]
+},
+"757477556": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+645.6,
+-423.5
+]
+},
+"757478029": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+511.5,
+-823.1
+]
+},
+"757478030": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+549.9,
+-752.9
+]
+},
+"757478031": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+676.3,
+-794.3
+]
+},
+"757479706": {
+"surface": "ASPH_OLD",
+"basis": "osm",
+"name": "service",
+"c": [
+380.5,
+503.2
+]
+},
+"757864194": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+1055.5,
+-8.7
+]
+},
+"757867530": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+1060.1,
+-438.2
+]
+},
+"757867532": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+889.6,
+-131.7
+]
+},
+"757867533": {
+"surface": "CYCLE_RED_BLUE",
+"basis": "published",
+"name": "cycleway",
+"c": [
+825.8,
+163.2
+]
+},
+"758455609": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+74.7,
+49.5
+]
+},
+"761099444": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+769.5,
+62.5
+]
+},
+"761099445": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+902.2,
+439.6
+]
+},
+"817157926": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+526.7,
+-518.8
+]
+},
+"817157927": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+328.2,
+-460.3
+]
+},
+"817157930": {
+"surface": "ASPH_MAIN",
+"basis": "assumed",
+"name": "光华路",
+"c": [
+924.5,
+-335.4
+]
+},
+"852646110": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-37.7,
+238.6
+]
+},
+"853328355": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+693.2,
+-304.7
+]
+},
+"853328361": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+306.9,
+-915.2
+]
+},
+"853328362": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+302.0,
+-879.7
+]
+},
+"853328363": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+229.1,
+-942.8
+]
+},
+"853328364": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+220.3,
+-903.5
+]
+},
+"853328365": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+234.8,
+-977.9
+]
+},
+"853328366": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+309.9,
+-953.6
+]
+},
+"853328371": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+461.0,
+-659.6
+]
+},
+"856849935": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "牡丹园",
+"c": [
+249.0,
+-154.8
+]
+},
+"858252105": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+388.7,
+-526.4
+]
+},
+"858252108": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+919.1,
+-165.6
+]
+},
+"858252113": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+280.3,
+165.9
+]
+},
+"861081177": {
+"surface": "TURF_ART",
+"basis": "seen",
+"name": "门球场",
+"c": [
+72.7,
+-395.8
+]
+},
+"863690581": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+-550.1,
+-220.3
+]
+},
+"863690582": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+-592.7,
+-224.8
+]
+},
+"887441694": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-118.9,
+-440.9
+]
+},
+"915703009": {
+"surface": "SAND_COURT",
+"basis": "seen",
+"name": "沙滩排球场",
+"c": [
+797.3,
+155.0
+]
+},
+"961763060": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+527.5,
+-623.4
+]
+},
+"972781941": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "pedestrian",
+"c": [
+153.3,
+950.9
+]
+},
+"972781950": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+2.5,
+-331.9
+]
+},
+"972781953": {
+"surface": "GRANITE_PINK",
+"basis": "seen",
+"name": "莲桥",
+"c": [
+-308.0,
+-246.3
+]
+},
+"972781954": {
+"surface": "GRANITE_PINK",
+"basis": "seen",
+"name": "莲桥",
+"c": [
+-312.6,
+-238.3
+]
+},
+"972781955": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-283.7,
+-248.2
+]
+},
+"972781956": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-291.9,
+-248.2
+]
+},
+"972781957": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-468.9,
+-273.6
+]
+},
+"972781958": {
+"surface": "GRANITE_PINK",
+"basis": "assumed",
+"name": "望桥",
+"c": [
+-480.3,
+-270.7
+]
+},
+"972781959": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-425.7,
+-145.8
+]
+},
+"972781960": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-428.5,
+-133.6
+]
+},
+"972781968": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+180.8,
+35.4
+]
+},
+"972781969": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+118.3,
+31.0
+]
+},
+"972781970": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+118.0,
+41.0
+]
+},
+"972781971": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+202.0,
+121.5
+]
+},
+"972781972": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+187.2,
+124.5
+]
+},
+"972791622": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+891.4,
+-577.1
+]
+},
+"972791623": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "service",
+"c": [
+-374.8,
+984.2
+]
+},
+"972791624": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "service",
+"c": [
+-324.2,
+988.4
+]
+},
+"972834769": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+1.9,
+150.2
+]
+},
+"972834770": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+1.1,
+184.0
+]
+},
+"972834771": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+27.1,
+336.0
+]
+},
+"972834772": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+25.0,
+368.5
+]
+},
+"972837467": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+896.6,
+279.8
+]
+},
+"981212922": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-282.6,
+432.3
+]
+},
+"981212923": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-290.5,
+362.1
+]
+},
+"981212924": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-380.1,
+369.5
+]
+},
+"981469696": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+543.6,
+-209.4
+]
+},
+"981469697": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+583.3,
+-157.6
+]
+},
+"981469698": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+538.1,
+-69.3
+]
+},
+"981469699": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+632.0,
+-103.2
+]
+},
+"981469700": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+532.5,
+52.1
+]
+},
+"981469701": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+523.6,
+219.3
+]
+},
+"981469702": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+515.1,
+456.4
+]
+},
+"993276070": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+343.8,
+-641.2
+]
+},
+"993276071": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+334.7,
+-642.6
+]
+},
+"993282141": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+512.9,
+-686.0
+]
+},
+"993282142": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+517.2,
+-697.1
+]
+},
+"993282143": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+517.2,
+-681.6
+]
+},
+"993282839": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+425.2,
+-471.2
+]
+},
+"993282840": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "法图东侧下沉广场",
+"c": [
+428.8,
+-494.3
+]
+},
+"993282842": {
+"surface": "ASPH_MAIN",
+"basis": "seen",
+"name": "清华路",
+"c": [
+691.8,
+-287.8
+]
+},
+"993282843": {
+"surface": "ASPH_MAIN",
+"basis": "seen",
+"name": "清华路",
+"c": [
+154.8,
+-303.1
+]
+},
+"993287102": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+468.0,
+-300.8
+]
+},
+"993287103": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+397.1,
+-293.6
+]
+},
+"993288483": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+238.1,
+-308.1
+]
+},
+"993288485": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+154.7,
+-306.7
+]
+},
+"993288486": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+92.0,
+-300.3
+]
+},
+"993288487": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+155.0,
+-298.8
+]
+},
+"993288489": {
+"surface": "WATER",
+"basis": "osm",
+"name": "water",
+"c": [
+54.6,
+-318.1
+]
+},
+"993289036": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+727.3,
+-742.8
+]
+},
+"993289037": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+693.3,
+-743.9
+]
+},
+"993409173": {
+"surface": "ASPH_MAIN",
+"basis": "assumed",
+"name": "光华路",
+"c": [
+932.8,
+-561.1
+]
+},
+"1000480078": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "footway",
+"c": [
+833.0,
+-191.9
+]
+},
+"1000480079": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "footway",
+"c": [
+838.8,
+-139.4
+]
+},
+"1000480080": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+791.0,
+-148.6
+]
+},
+"1000480081": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+789.5,
+-273.0
+]
+},
+"1000480082": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+887.9,
+-289.2
+]
+},
+"1000520495": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+760.1,
+-559.3
+]
+},
+"1010697344": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+768.8,
+582.6
+]
+},
+"1010697345": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+772.3,
+522.8
+]
+},
+"1010697346": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+789.7,
+541.6
+]
+},
+"1010697347": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+796.0,
+371.9
+]
+},
+"1010697348": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+815.2,
+351.7
+]
+},
+"1010697349": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+615.0,
+651.9
+]
+},
+"1010697350": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+707.7,
+657.9
+]
+},
+"1010697351": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+681.7,
+615.7
+]
+},
+"1010697352": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+640.7,
+644.4
+]
+},
+"1010697353": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+619.4,
+640.4
+]
+},
+"1010697354": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+756.6,
+641.8
+]
+},
+"1010697355": {
+"surface": "ASPH_MAIN",
+"basis": "seen",
+"name": "至善路",
+"c": [
+-169.0,
+242.7
+]
+},
+"1010697356": {
+"surface": "ASPH_MAIN",
+"basis": "seen",
+"name": "至善路",
+"c": [
+178.7,
+268.4
+]
+},
+"1011349594": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+847.3,
+-346.9
+]
+},
+"1011349595": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+804.1,
+-380.8
+]
+},
+"1011349596": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+753.5,
+-376.4
+]
+},
+"1011349597": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+611.8,
+-359.2
+]
+},
+"1011349598": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+601.0,
+-58.1
+]
+},
+"1011349599": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+670.5,
+-47.6
+]
+},
+"1011349600": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+616.1,
+-113.8
+]
+},
+"1011349602": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+489.3,
+-223.2
+]
+},
+"1011412213": {
+"surface": "ASPH_MAIN",
+"basis": "seen",
+"name": "清华路",
+"c": [
+-650.2,
+-434.6
+]
+},
+"1011412214": {
+"surface": "ASPH_MAIN",
+"basis": "seen",
+"name": "清华路",
+"c": [
+-579.3,
+-432.1
+]
+},
+"1031396020": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+-224.3,
+-912.8
+]
+},
+"1047727739": {
+"surface": "CONC_ROAD",
+"basis": "osm partial",
+"name": "熙春路",
+"c": [
+-231.0,
+211.1
+]
+},
+"1047727740": {
+"surface": "CONC_ROAD",
+"basis": "osm partial",
+"name": "熙春路",
+"c": [
+-224.9,
+13.7
+]
+},
+"1054409982": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+981.0,
+66.2
+]
+},
+"1058772787": {
+"surface": "SAND_COURT",
+"basis": "osm",
+"name": "pitch",
+"c": [
+-99.1,
+-748.6
+]
+},
+"1058772789": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "网球场（原棒球场）",
+"c": [
+-112.8,
+-798.1
+]
+},
+"1058772790": {
+"surface": "TURF_ART",
+"basis": "seen",
+"name": "pitch",
+"c": [
+-98.2,
+-851.8
+]
+},
+"1059162679": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-125.4,
+-295.5
+]
+},
+"1059165151": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-215.8,
+-112.4
+]
+},
+"1059166264": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-111.3,
+-178.6
+]
+},
+"1059166265": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-109.6,
+-202.3
+]
+},
+"1059166266": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-63.5,
+-181.7
+]
+},
+"1059166267": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-71.7,
+-42.4
+]
+},
+"1059166268": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-49.0,
+-40.1
+]
+},
+"1059173089": {
+"surface": "WATER",
+"basis": "osm",
+"name": "中水池",
+"c": [
+-255.7,
+-364.9
+]
+},
+"1059173091": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-198.2,
+-221.3
+]
+},
+"1059178272": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-413.7,
+-206.4
+]
+},
+"1059178273": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-373.8,
+-205.4
+]
+},
+"1059178274": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-395.3,
+-151.4
+]
+},
+"1059194745": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "pitch",
+"c": [
+-190.3,
+772.6
+]
+},
+"1059194746": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "pitch",
+"c": [
+-206.9,
+771.0
+]
+},
+"1059194747": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "pitch",
+"c": [
+-223.5,
+769.3
+]
+},
+"1059194748": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "pitch",
+"c": [
+-239.9,
+768.4
+]
+},
+"1059420685": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-533.6,
+-321.4
+]
+},
+"1059420686": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-706.2,
+-384.7
+]
+},
+"1059455089": {
+"surface": "ASPH_OLD",
+"basis": "osm",
+"name": "service",
+"c": [
+381.2,
+562.7
+]
+},
+"1059455090": {
+"surface": "ASPH_MAIN",
+"basis": "assumed",
+"name": "紫荆路",
+"c": [
+873.7,
+612.9
+]
+},
+"1059455091": {
+"surface": "ASPH_MAIN",
+"basis": "assumed",
+"name": "明德路",
+"c": [
+678.6,
+778.4
+]
+},
+"1059596761": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+434.2,
+-514.5
+]
+},
+"1059596762": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-222.2,
+-50.3
+]
+},
+"1059596763": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-191.7,
+-246.3
+]
+},
+"1059596764": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-121.0,
+-218.8
+]
+},
+"1059596765": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+-95.9,
+38.3
+]
+},
+"1059752371": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-294.2,
+-334.6
+]
+},
+"1059752372": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-302.0,
+-348.8
+]
+},
+"1059752373": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-286.7,
+-290.0
+]
+},
+"1059752374": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-319.0,
+-355.0
+]
+},
+"1059752376": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-380.4,
+-308.3
+]
+},
+"1060203650": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+948.7,
+-144.0
+]
+},
+"1060203651": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+755.5,
+86.3
+]
+},
+"1060203652": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+585.6,
+98.2
+]
+},
+"1060203653": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+588.6,
+33.2
+]
+},
+"1060203654": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+664.9,
+122.9
+]
+},
+"1060203655": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+748.3,
+126.8
+]
+},
+"1060203656": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+565.0,
+-23.8
+]
+},
+"1060203658": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+625.6,
+-217.7
+]
+},
+"1060203659": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+626.1,
+-256.1
+]
+},
+"1060203660": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+754.4,
+-212.6
+]
+},
+"1060203661": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+752.7,
+-163.5
+]
+},
+"1060943341": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+892.8,
+488.9
+]
+},
+"1060943342": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+828.5,
+510.2
+]
+},
+"1060943343": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+845.3,
+505.0
+]
+},
+"1060946452": {
+"surface": "ASPH_MAIN",
+"basis": "assumed",
+"name": "紫荆路",
+"c": [
+609.4,
+597.3
+]
+},
+"1060946453": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+783.3,
+613.8
+]
+},
+"1060954485": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+406.1,
+195.5
+]
+},
+"1060954486": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+283.0,
+183.4
+]
+},
+"1060954487": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+293.6,
+184.1
+]
+},
+"1060954488": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+469.2,
+-91.6
+]
+},
+"1060954489": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+428.9,
+-135.9
+]
+},
+"1060954490": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+450.3,
+-112.9
+]
+},
+"1060954491": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+505.8,
+-50.9
+]
+},
+"1060959369": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "garden",
+"c": [
+408.9,
+215.6
+]
+},
+"1060959371": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+280.9,
+226.7
+]
+},
+"1061382588": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+-25.6,
+-891.7
+]
+},
+"1061382589": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "unclassified",
+"c": [
+-110.5,
+-899.7
+]
+},
+"1061382590": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-378.9,
+-653.5
+]
+},
+"1061393038": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-229.1,
+-51.0
+]
+},
+"1061393039": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-220.3,
+-19.8
+]
+},
+"1061393040": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-124.0,
+-0.1
+]
+},
+"1061393041": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-138.6,
+-12.6
+]
+},
+"1061393042": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-44.1,
+25.6
+]
+},
+"1061393043": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+-53.3,
+25.1
+]
+},
+"1061664026": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-145.9,
+580.6
+]
+},
+"1061664027": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-89.6,
+442.3
+]
+},
+"1061667501": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+80.9,
+457.4
+]
+},
+"1061667502": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+77.9,
+462.0
+]
+},
+"1061667503": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+88.6,
+468.5
+]
+},
+"1061667504": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+86.5,
+602.1
+]
+},
+"1061965365": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-422.6,
+-188.1
+]
+},
+"1061965369": {
+"surface": "CONC_ROAD",
+"basis": "osm",
+"name": "cycleway",
+"c": [
+-400.6,
+-13.6
+]
+},
+"1061965370": {
+"surface": "ASPH_MAIN",
+"basis": "assumed",
+"name": "近春路",
+"c": [
+-492.0,
+-32.1
+]
+},
+"1061965371": {
+"surface": "ASPH_MAIN",
+"basis": "assumed",
+"name": "近春路",
+"c": [
+-503.6,
+124.7
+]
+},
+"1061965372": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "手球场",
+"c": [
+-300.0,
+203.5
+]
+},
+"1062021900": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+688.6,
+-160.5
+]
+},
+"1062021901": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+716.5,
+-140.9
+]
+},
+"1062021902": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+654.3,
+-143.5
+]
+},
+"1062021903": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+688.0,
+-146.6
+]
+},
+"1062021904": {
+"surface": "ASPH_MAIN",
+"basis": "assumed",
+"name": "近春路",
+"c": [
+-464.7,
+-441.8
+]
+},
+"1062021905": {
+"surface": "ASPH_MAIN",
+"basis": "assumed",
+"name": "近春路",
+"c": [
+-456.5,
+-512.1
+]
+},
+"1062021906": {
+"surface": "CONC_ROAD",
+"basis": "osm partial",
+"name": "熙春路",
+"c": [
+-214.6,
+-428.4
+]
+},
+"1062021907": {
+"surface": "CONC_ROAD",
+"basis": "osm partial",
+"name": "熙春路",
+"c": [
+-199.7,
+-672.3
+]
+},
+"1062021908": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-412.6,
+149.3
+]
+},
+"1062021909": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-413.0,
+159.1
+]
+},
+"1062564395": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-568.1,
+74.4
+]
+},
+"1062564396": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-586.8,
+73.2
+]
+},
+"1062564397": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-530.5,
+95.0
+]
+},
+"1062564398": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-544.6,
+104.3
+]
+},
+"1062564399": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-535.5,
+76.3
+]
+},
+"1062564400": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-511.7,
+96.6
+]
+},
+"1062818697": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+931.7,
+-402.2
+]
+},
+"1062818699": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+669.3,
+-514.0
+]
+},
+"1063157593": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-161.2,
+-236.9
+]
+},
+"1063157594": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-155.0,
+-189.2
+]
+},
+"1063157595": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-54.4,
+-98.1
+]
+},
+"1063557291": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+444.0,
+-398.9
+]
+},
+"1063557292": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+445.1,
+-427.4
+]
+},
+"1063557293": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+447.0,
+-477.6
+]
+},
+"1063557294": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+435.6,
+-458.0
+]
+},
+"1063557295": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+328.6,
+-421.4
+]
+},
+"1063557296": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+391.6,
+-399.7
+]
+},
+"1063557297": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+383.5,
+-459.6
+]
+},
+"1063557298": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+463.6,
+-727.8
+]
+},
+"1063557299": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+464.6,
+-757.1
+]
+},
+"1063557300": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+465.5,
+-790.9
+]
+},
+"1063557301": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+466.2,
+-815.4
+]
+},
+"1063557302": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+462.9,
+-705.2
+]
+},
+"1063557303": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+532.5,
+-423.6
+]
+},
+"1063557304": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+601.3,
+-595.9
+]
+},
+"1063557305": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+843.4,
+-634.4
+]
+},
+"1063557306": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+850.0,
+-627.3
+]
+},
+"1063557307": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+783.5,
+-510.5
+]
+},
+"1063588925": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+1035.3,
+-201.9
+]
+},
+"1063588926": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+924.2,
+316.0
+]
+},
+"1063588927": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+935.7,
+233.9
+]
+},
+"1063588928": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+991.0,
+235.5
+]
+},
+"1063588929": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+631.7,
+-553.2
+]
+},
+"1064533143": {
+"surface": "ASPH_MAIN",
+"basis": "seen",
+"name": "清华路",
+"c": [
+566.6,
+-292.4
+]
+},
+"1064533144": {
+"surface": "ASPH_MAIN",
+"basis": "seen",
+"name": "清华路",
+"c": [
+364.3,
+-299.9
+]
+},
+"1064533145": {
+"surface": "ASPH_MAIN",
+"basis": "seen",
+"name": "清华路",
+"c": [
+818.1,
+-283.2
+]
+},
+"1065783251": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-714.0,
+-275.2
+]
+},
+"1065783258": {
+"surface": "ASPH_MAIN",
+"basis": "seen",
+"name": "清华路",
+"c": [
+-740.8,
+-424.9
+]
+},
+"1066880982": {
+"surface": "ASPH_MAIN",
+"basis": "assumed",
+"name": "光华路",
+"c": [
+922.0,
+-438.3
+]
+},
+"1066880986": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "cycleway",
+"c": [
+125.4,
+359.4
+]
+},
+"1066880987": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "cycleway",
+"c": [
+166.5,
+283.2
+]
+},
+"1066880988": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+205.5,
+147.3
+]
+},
+"1066880989": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+307.7,
+75.3
+]
+},
+"1066880990": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+296.2,
+86.2
+]
+},
+"1067066494": {
+"surface": "CYCLE_RED_BLUE",
+"basis": "published",
+"name": "cycleway",
+"c": [
+941.9,
+-19.2
+]
+},
+"1067066495": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+505.8,
+-568.8
+]
+},
+"1067066496": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+412.1,
+-665.8
+]
+},
+"1067066497": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+450.6,
+-659.9
+]
+},
+"1067066498": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+348.4,
+-591.7
+]
+},
+"1067066499": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+792.2,
+-348.4
+]
+},
+"1067066500": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+568.5,
+-491.2
+]
+},
+"1067066501": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+568.6,
+-509.2
+]
+},
+"1067066502": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+584.9,
+-457.8
+]
+},
+"1067066503": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+448.6,
+-515.7
+]
+},
+"1067066504": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+388.7,
+-581.0
+]
+},
+"1067508249": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+232.9,
+-21.0
+]
+},
+"1067508250": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+235.7,
+-162.2
+]
+},
+"1067508251": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+226.7,
+-150.6
+]
+},
+"1067508252": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+215.6,
+-143.8
+]
+},
+"1067508254": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+99.4,
+-181.3
+]
+},
+"1067508255": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+47.3,
+-239.6
+]
+},
+"1067508256": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+30.6,
+-265.8
+]
+},
+"1067508257": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+85.5,
+-42.2
+]
+},
+"1068304260": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+-339.9,
+868.2
+]
+},
+"1068304261": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-351.1,
+726.7
+]
+},
+"1068304262": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-385.3,
+692.4
+]
+},
+"1070554913": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-418.2,
+-280.9
+]
+},
+"1070554914": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-339.8,
+16.2
+]
+},
+"1070554915": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-452.3,
+56.6
+]
+},
+"1070554916": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-455.1,
+101.5
+]
+},
+"1070554917": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-453.6,
+78.8
+]
+},
+"1070554918": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-368.0,
+137.7
+]
+},
+"1070554919": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-453.8,
+125.0
+]
+},
+"1070554920": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-348.7,
+144.2
+]
+},
+"1070554921": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-341.5,
+135.0
+]
+},
+"1070554923": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-651.2,
+206.0
+]
+},
+"1070554924": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-600.0,
+177.0
+]
+},
+"1070554925": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-393.2,
+-298.1
+]
+},
+"1070554926": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-436.3,
+-301.3
+]
+},
+"1070554927": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-415.3,
+-314.2
+]
+},
+"1070554928": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-416.6,
+-299.0
+]
+},
+"1070559280": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "憩园",
+"c": [
+-88.4,
+229.1
+]
+},
+"1070559281": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+118.8,
+225.6
+]
+},
+"1070559282": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+106.8,
+171.2
+]
+},
+"1091647488": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "path",
+"c": [
+-267.8,
+103.8
+]
+},
+"1091647489": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "path",
+"c": [
+-292.4,
+109.7
+]
+},
+"1091647490": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "path",
+"c": [
+-259.9,
+110.9
+]
+},
+"1091652468": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "wood",
+"c": [
+328.3,
+740.6
+]
+},
+"1091652469": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "wood",
+"c": [
+276.5,
+677.8
+]
+},
+"1091652470": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "wood",
+"c": [
+307.4,
+635.5
+]
+},
+"1091652471": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "wood",
+"c": [
+353.0,
+621.1
+]
+},
+"1091829946": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "小花园",
+"c": [
+539.8,
+846.2
+]
+},
+"1091829948": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "path",
+"c": [
+582.3,
+848.2
+]
+},
+"1091840262": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "path",
+"c": [
+605.7,
+888.9
+]
+},
+"1113372331": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+547.5,
+-676.0
+]
+},
+"1113372334": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+604.3,
+-610.3
+]
+},
+"1113711559": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "万泉河亲水平台",
+"c": [
+198.2,
+79.3
+]
+},
+"1113711561": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+-19.3,
+117.2
+]
+},
+"1113711562": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-19.9,
+130.4
+]
+},
+"1113711564": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+421.6,
+-70.9
+]
+},
+"1113711565": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+423.5,
+-109.3
+]
+},
+"1113711566": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+307.0,
+-194.4
+]
+},
+"1113711567": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+256.2,
+157.5
+]
+},
+"1113711568": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+250.2,
+175.6
+]
+},
+"1113711569": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+277.5,
+-27.3
+]
+},
+"1113711570": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+235.7,
+227.2
+]
+},
+"1113711572": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+297.7,
+506.1
+]
+},
+"1113711573": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+316.8,
+551.9
+]
+},
+"1113711574": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+351.0,
+557.1
+]
+},
+"1113711575": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+281.9,
+548.7
+]
+},
+"1113711576": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+224.5,
+524.2
+]
+},
+"1113711578": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+155.4,
+905.1
+]
+},
+"1113711579": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+77.5,
+820.3
+]
+},
+"1113711580": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+60.0,
+785.1
+]
+},
+"1113711581": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+241.3,
+961.6
+]
+},
+"1113711582": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+312.5,
+1032.9
+]
+},
+"1113711584": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+202.9,
+997.0
+]
+},
+"1113711585": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+211.1,
+1010.7
+]
+},
+"1113711586": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+127.0,
+868.7
+]
+},
+"1113711588": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+353.3,
+405.1
+]
+},
+"1113711589": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+338.9,
+401.7
+]
+},
+"1113711590": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+377.6,
+406.3
+]
+},
+"1113711591": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+298.9,
+427.8
+]
+},
+"1113711592": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+360.4,
+432.6
+]
+},
+"1113711593": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+318.5,
+430.4
+]
+},
+"1113711594": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+300.0,
+351.1
+]
+},
+"1113711595": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+302.9,
+407.9
+]
+},
+"1115143045": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+338.0,
+-154.1
+]
+},
+"1115143046": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+336.6,
+-113.0
+]
+},
+"1115143048": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+43.1,
+700.2
+]
+},
+"1115143049": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-515.2,
+-282.3
+]
+},
+"1115143050": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-543.9,
+-249.3
+]
+},
+"1128217372": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+770.0,
+-287.0
+]
+},
+"1128217373": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+615.5,
+-289.8
+]
+},
+"1128357407": {
+"surface": "PAVER_GREY",
+"basis": "osm",
+"name": "祖龙广场",
+"c": [
+321.8,
+180.8
+]
+},
+"1136929490": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-123.2,
+-470.8
+]
+},
+"1144343542": {
+"surface": "CONC_ROAD",
+"basis": "osm",
+"name": "service",
+"c": [
+-40.6,
+34.4
+]
+},
+"1144343543": {
+"surface": "CONC_ROAD",
+"basis": "osm",
+"name": "service",
+"c": [
+32.2,
+38.5
+]
+},
+"1149696615": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+591.0,
+369.8
+]
+},
+"1149696616": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+528.3,
+391.2
+]
+},
+"1149786293": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+894.9,
+133.3
+]
+},
+"1149786294": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+106.1,
+536.4
+]
+},
+"1150141911": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+692.9,
+-275.1
+]
+},
+"1150141912": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+691.4,
+-240.9
+]
+},
+"1150141913": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+692.0,
+-255.1
+]
+},
+"1150459862": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+809.8,
+-449.7
+]
+},
+"1150459863": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+780.1,
+-446.1
+]
+},
+"1150459864": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+787.0,
+-475.6
+]
+},
+"1150459865": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+925.0,
+-437.5
+]
+},
+"1150459866": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+926.3,
+-482.3
+]
+},
+"1150459867": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+925.9,
+-399.6
+]
+},
+"1150459868": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+918.0,
+-438.9
+]
+},
+"1150459869": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+922.7,
+-400.4
+]
+},
+"1150459870": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+921.0,
+-483.6
+]
+},
+"1150459871": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+865.0,
+-467.6
+]
+},
+"1150459872": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+542.2,
+-810.2
+]
+},
+"1150459873": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+457.8,
+-816.6
+]
+},
+"1150459874": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+712.4,
+541.7
+]
+},
+"1150459875": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+729.5,
+577.8
+]
+},
+"1150459876": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+736.5,
+519.2
+]
+},
+"1150459877": {
+"surface": "WATER",
+"basis": "osm",
+"name": "water",
+"c": [
+770.5,
+517.3
+]
+},
+"1150459880": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+894.5,
+533.2
+]
+},
+"1150459881": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+854.5,
+583.3
+]
+},
+"1150459882": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+850.1,
+537.0
+]
+},
+"1150459883": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+422.5,
+337.5
+]
+},
+"1150459884": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-79.2,
+235.2
+]
+},
+"1150459885": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+29.0,
+250.1
+]
+},
+"1150459886": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-92.7,
+126.9
+]
+},
+"1150459887": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-100.5,
+226.2
+]
+},
+"1150459888": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+-93.8,
+224.5
+]
+},
+"1150459889": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+-97.4,
+221.0
+]
+},
+"1150459890": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-82.3,
+211.0
+]
+},
+"1150459891": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+231.4,
+263.1
+]
+},
+"1150459892": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+179.3,
+263.5
+]
+},
+"1150459893": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+41.4,
+215.0
+]
+},
+"1150459894": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+16.6,
+219.4
+]
+},
+"1150459895": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "情人坡憩园",
+"c": [
+158.5,
+224.5
+]
+},
+"1150459896": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+107.1,
+243.4
+]
+},
+"1150459897": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+139.9,
+196.5
+]
+},
+"1150459898": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+159.2,
+224.6
+]
+},
+"1150469991": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-514.9,
+-173.7
+]
+},
+"1150469992": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-392.4,
+-414.7
+]
+},
+"1150469993": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-679.9,
+-424.0
+]
+},
+"1150469994": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-578.2,
+-425.3
+]
+},
+"1150469995": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-391.6,
+-426.1
+]
+},
+"1150469996": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-684.4,
+-437.6
+]
+},
+"1150469997": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-582.4,
+-436.3
+]
+},
+"1150469998": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-57.7,
+-356.7
+]
+},
+"1150469999": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+123.3,
+-307.6
+]
+},
+"1150470000": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-89.9,
+-354.4
+]
+},
+"1150470001": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-195.9,
+-392.9
+]
+},
+"1150470002": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+346.8,
+-468.4
+]
+},
+"1150470003": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+502.3,
+-425.9
+]
+},
+"1150470004": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+339.5,
+-499.6
+]
+},
+"1150470005": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+335.4,
+-4.6
+]
+},
+"1150470006": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+300.0,
+8.2
+]
+},
+"1150470007": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+300.0,
+-16.2
+]
+},
+"1150470008": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+296.3,
+108.6
+]
+},
+"1150470009": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+393.7,
+161.9
+]
+},
+"1150470010": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+380.6,
+212.6
+]
+},
+"1150470011": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+366.0,
+194.3
+]
+},
+"1150470012": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+356.4,
+194.0
+]
+},
+"1165554377": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+685.4,
+401.2
+]
+},
+"1165554378": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+717.5,
+475.2
+]
+},
+"1166085708": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+3.5,
+-46.5
+]
+},
+"1166085709": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+2.2,
+-33.8
+]
+},
+"1166085710": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+2.5,
+-41.9
+]
+},
+"1166085711": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+1.9,
+-26.8
+]
+},
+"1166085712": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "0304广场",
+"c": [
+384.9,
+37.0
+]
+},
+"1166085713": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+224.9,
+28.1
+]
+},
+"1166085714": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+198.6,
+42.9
+]
+},
+"1166085715": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+214.5,
+43.2
+]
+},
+"1166096248": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+342.7,
+528.9
+]
+},
+"1166096249": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+323.5,
+379.0
+]
+},
+"1166096250": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+302.5,
+372.5
+]
+},
+"1166096251": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+288.8,
+389.2
+]
+},
+"1172474731": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+355.4,
+46.7
+]
+},
+"1172474732": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+381.1,
+-118.7
+]
+},
+"1172474733": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+377.7,
+-174.8
+]
+},
+"1172474734": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+427.5,
+-278.6
+]
+},
+"1172474735": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+423.5,
+-281.4
+]
+},
+"1172474736": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+681.8,
+-522.5
+]
+},
+"1172474737": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+717.5,
+-521.2
+]
+},
+"1172474738": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+761.8,
+-675.2
+]
+},
+"1172474739": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+914.5,
+-603.6
+]
+},
+"1172474740": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+992.3,
+-368.1
+]
+},
+"1172474741": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+927.6,
+-333.5
+]
+},
+"1172474742": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+920.4,
+-334.4
+]
+},
+"1172474744": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+852.8,
+-198.2
+]
+},
+"1172474745": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+911.0,
+-38.5
+]
+},
+"1172474746": {
+"surface": "CYCLE_RED_BLUE",
+"basis": "published",
+"name": "cycleway",
+"c": [
+959.0,
+-82.3
+]
+},
+"1172474747": {
+"surface": "CYCLE_RED_BLUE",
+"basis": "published",
+"name": "cycleway",
+"c": [
+985.4,
+-99.8
+]
+},
+"1172474748": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+1044.2,
+-67.7
+]
+},
+"1172474749": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+942.7,
+-8.7
+]
+},
+"1172474750": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+686.4,
+-12.4
+]
+},
+"1172474751": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+843.4,
+-9.4
+]
+},
+"1172474752": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+828.3,
+-19.2
+]
+},
+"1177716109": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+907.1,
+355.5
+]
+},
+"1177716110": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+922.4,
+398.8
+]
+},
+"1177716111": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+918.3,
+401.2
+]
+},
+"1177717908": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+235.6,
+490.3
+]
+},
+"1178099031": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+389.3,
+44.7
+]
+},
+"1178099032": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+387.7,
+50.4
+]
+},
+"1178099033": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+402.3,
+33.0
+]
+},
+"1178099034": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+402.5,
+27.1
+]
+},
+"1178099035": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+345.2,
+15.4
+]
+},
+"1178099036": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+409.1,
+-7.8
+]
+},
+"1178099037": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+386.8,
+34.5
+]
+},
+"1178099038": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+417.6,
+47.8
+]
+},
+"1178530387": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "garden",
+"c": [
+-540.1,
+182.3
+]
+},
+"1178530388": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "garden",
+"c": [
+-540.1,
+146.3
+]
+},
+"1178530391": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-379.3,
+63.5
+]
+},
+"1178530395": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-360.5,
+138.1
+]
+},
+"1178530396": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-412.4,
+135.2
+]
+},
+"1178530399": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-396.9,
+62.9
+]
+},
+"1178530400": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-399.1,
+90.2
+]
+},
+"1178530402": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-416.9,
+212.7
+]
+},
+"1178530403": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+-207.6,
+312.5
+]
+},
+"1178530404": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+-153.3,
+316.1
+]
+},
+"1178530405": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-180.9,
+319.8
+]
+},
+"1178530406": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-140.6,
+345.0
+]
+},
+"1178530407": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-180.5,
+308.7
+]
+},
+"1178530409": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "garden",
+"c": [
+-94.2,
+359.8
+]
+},
+"1178530412": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "garden",
+"c": [
+-281.6,
+102.7
+]
+},
+"1178530415": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+-2.6,
+142.9
+]
+},
+"1178530416": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+-3.5,
+153.5
+]
+},
+"1190946802": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+443.9,
+-490.6
+]
+},
+"1190946804": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+811.2,
+-232.1
+]
+},
+"1190946809": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "地质之角",
+"c": [
+217.1,
+-48.0
+]
+},
+"1190946810": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+248.7,
+-151.0
+]
+},
+"1190946811": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+424.6,
+103.1
+]
+},
+"1190946812": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+425.3,
+89.7
+]
+},
+"1196722202": {
+"surface": "ASPH_MAIN",
+"basis": "seen",
+"name": "清华路",
+"c": [
+871.4,
+-269.6
+]
+},
+"1196722204": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+1052.6,
+-189.5
+]
+},
+"1196722205": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+1056.5,
+-309.5
+]
+},
+"1196722206": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+240.0,
+-233.6
+]
+},
+"1196722207": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+285.4,
+-230.6
+]
+},
+"1196722212": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+-18.3,
+-248.7
+]
+},
+"1196722213": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+-9.9,
+-247.2
+]
+},
+"1196722215": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-44.8,
+-64.1
+]
+},
+"1196926414": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+604.1,
+-812.6
+]
+},
+"1196926415": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+613.5,
+-810.3
+]
+},
+"1211983168": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "pitch",
+"c": [
+543.0,
+346.7
+]
+},
+"1211983170": {
+"surface": "COURT_GREEN_RED",
+"basis": "seen",
+"name": "pitch",
+"c": [
+671.8,
+356.9
+]
+},
+"1216697513": {
+"surface": "ASPH_MAIN",
+"basis": "assumed",
+"name": "紫荆路",
+"c": [
+756.1,
+605.2
+]
+},
+"1216697514": {
+"surface": "ASPH_MAIN",
+"basis": "assumed",
+"name": "紫荆路",
+"c": [
+506.3,
+592.2
+]
+},
+"1216697516": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+37.8,
+93.1
+]
+},
+"1230282604": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+804.8,
+484.1
+]
+},
+"1230282613": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "garden",
+"c": [
+548.2,
+217.7
+]
+},
+"1254542913": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+192.2,
+-165.9
+]
+},
+"1254542914": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+278.2,
+-158.5
+]
+},
+"1254542915": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+258.6,
+-160.2
+]
+},
+"1256479176": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+880.0,
+-261.9
+]
+},
+"1312433509": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+639.3,
+-240.5
+]
+},
+"1312433510": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+741.5,
+-236.1
+]
+},
+"1316913388": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "pitch",
+"c": [
+-236.1,
+727.7
+]
+},
+"1316913389": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "pitch",
+"c": [
+-213.5,
+729.1
+]
+},
+"1316917849": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-399.2,
+503.9
+]
+},
+"1316917850": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-365.1,
+541.0
+]
+},
+"1316917851": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-424.4,
+493.1
+]
+},
+"1316917852": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "pitch",
+"c": [
+-357.8,
+481.8
+]
+},
+"1316917853": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-340.9,
+595.4
+]
+},
+"1316917854": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-399.5,
+642.6
+]
+},
+"1316917855": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-291.2,
+644.0
+]
+},
+"1316917856": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-227.5,
+564.6
+]
+},
+"1316917857": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-400.2,
+725.5
+]
+},
+"1316917858": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "pitch",
+"c": [
+-219.5,
+662.6
+]
+},
+"1316917859": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-416.4,
+672.2
+]
+},
+"1316918703": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-392.1,
+623.2
+]
+},
+"1316918704": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-379.8,
+620.0
+]
+},
+"1316918705": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-363.1,
+622.7
+]
+},
+"1316920302": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-380.0,
+818.9
+]
+},
+"1316920303": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-386.2,
+857.1
+]
+},
+"1316920304": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+-404.5,
+891.4
+]
+},
+"1316920305": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-477.9,
+883.5
+]
+},
+"1316920306": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-302.0,
+858.6
+]
+},
+"1316920307": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+-252.0,
+825.2
+]
+},
+"1316920308": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-251.1,
+846.8
+]
+},
+"1316920309": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-267.5,
+882.3
+]
+},
+"1316920310": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-307.9,
+896.4
+]
+},
+"1316920311": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-284.1,
+924.2
+]
+},
+"1316920312": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-379.4,
+939.3
+]
+},
+"1316920313": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-320.5,
+934.9
+]
+},
+"1316920314": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-363.6,
+959.7
+]
+},
+"1316960044": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+-67.5,
+897.2
+]
+},
+"1316960045": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+-69.7,
+999.1
+]
+},
+"1316960046": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+623.5,
+389.9
+]
+},
+"1316961654": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-367.8,
+-187.4
+]
+},
+"1316961655": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-441.8,
+-368.9
+]
+},
+"1316961656": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-389.1,
+-360.9
+]
+},
+"1316961657": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-343.1,
+-338.1
+]
+},
+"1316961659": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-237.2,
+-386.7
+]
+},
+"1337325284": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "unclassified",
+"c": [
+-58.5,
+791.5
+]
+},
+"1337334008": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "pitch",
+"c": [
+-143.7,
+-853.0
+]
+},
+"1337334009": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "pitch",
+"c": [
+-46.2,
+-847.1
+]
+},
+"1337334010": {
+"surface": "TURF_ART",
+"basis": "seen",
+"name": "pitch",
+"c": [
+-95.0,
+-850.0
+]
+},
+"1337334012": {
+"surface": "WATER",
+"basis": "osm",
+"name": "华宇池",
+"c": [
+-107.2,
+-977.1
+]
+},
+"1337336743": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-108.2,
+958.6
+]
+},
+"1337336744": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-113.4,
+936.9
+]
+},
+"1337336745": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-130.1,
+901.1
+]
+},
+"1337336746": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-114.1,
+883.8
+]
+},
+"1337336747": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-178.6,
+890.9
+]
+},
+"1337336748": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-150.7,
+934.0
+]
+},
+"1337336749": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-178.5,
+979.5
+]
+},
+"1337336750": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-210.7,
+992.7
+]
+},
+"1337336751": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-115.4,
+991.8
+]
+},
+"1337336752": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-118.0,
+1004.9
+]
+},
+"1337336753": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "pedestrian",
+"c": [
+-154.0,
+946.6
+]
+},
+"1337336754": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "pedestrian",
+"c": [
+-75.2,
+951.5
+]
+},
+"1337336755": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+25.8,
+1010.2
+]
+},
+"1337336756": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+30.1,
+997.0
+]
+},
+"1337336757": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+17.6,
+958.7
+]
+},
+"1337336758": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+97.1,
+963.5
+]
+},
+"1337336759": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-12.5,
+891.9
+]
+},
+"1337336760": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+16.7,
+917.1
+]
+},
+"1337988106": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+-213.2,
+-969.4
+]
+},
+"1341538866": {
+"surface": "TURF_ART",
+"basis": "seen",
+"name": "pitch",
+"c": [
+-173.5,
+150.1
+]
+},
+"1341538868": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-458.3,
+-114.1
+]
+},
+"1341538869": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-446.8,
+-93.0
+]
+},
+"1341538870": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-419.3,
+-103.6
+]
+},
+"1341538871": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-440.1,
+-107.4
+]
+},
+"1341538872": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-428.2,
+-86.4
+]
+},
+"1341538873": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-343.0,
+-91.6
+]
+},
+"1341538874": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-360.9,
+-75.4
+]
+},
+"1341538875": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-363.8,
+-79.8
+]
+},
+"1341538876": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-517.3,
+-243.6
+]
+},
+"1341538880": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "unclassified",
+"c": [
+-102.7,
+-937.9
+]
+},
+"1341538881": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "unclassified",
+"c": [
+-101.5,
+-949.8
+]
+},
+"1341538882": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-83.3,
+-940.6
+]
+},
+"1341538883": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-70.0,
+-980.8
+]
+},
+"1341538884": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "曲径通幽",
+"c": [
+-90.8,
+-999.2
+]
+},
+"1341538885": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-110.9,
+-983.7
+]
+},
+"1341538886": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-145.2,
+-995.4
+]
+},
+"1341538887": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-150.2,
+-959.4
+]
+},
+"1341538888": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-129.5,
+-939.8
+]
+},
+"1341538890": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-173.0,
+-922.6
+]
+},
+"1341538891": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-190.9,
+-963.6
+]
+},
+"1344805320": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "桐荫乐园",
+"c": [
+-191.1,
+-988.7
+]
+},
+"1344805324": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-128.2,
+-1000.6
+]
+},
+"1344805325": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-114.9,
+-1008.6
+]
+},
+"1344805326": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "pitch",
+"c": [
+-71.6,
+-921.5
+]
+},
+"1344805327": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-75.0,
+-938.7
+]
+},
+"1344805328": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-71.6,
+-957.3
+]
+},
+"1344807552": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+-242.9,
+-953.1
+]
+},
+"1344807553": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+-239.8,
+-992.4
+]
+},
+"1348018216": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-89.5,
+-963.1
+]
+},
+"1348018217": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-87.1,
+-987.8
+]
+},
+"1348018218": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-87.3,
+-993.4
+]
+},
+"1348018219": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-88.1,
+-977.4
+]
+},
+"1348018220": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-87.6,
+-982.6
+]
+},
+"1348018227": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-92.1,
+-936.8
+]
+},
+"1348018228": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-90.9,
+-948.7
+]
+},
+"1373082952": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-285.4,
+719.1
+]
+},
+"1373082956": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-148.9,
+505.2
+]
+},
+"1373082957": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-296.5,
+470.9
+]
+},
+"1373082959": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "residential",
+"c": [
+-328.7,
+789.3
+]
+},
+"1373082960": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-170.0,
+763.1
+]
+},
+"1373082962": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+100.9,
+956.3
+]
+},
+"1377422335": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+269.8,
+-666.5
+]
+},
+"1377422336": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+276.9,
+-705.9
+]
+},
+"1377422337": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+283.9,
+-743.7
+]
+},
+"1377422338": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+288.5,
+-779.6
+]
+},
+"1377426185": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+196.3,
+-761.5
+]
+},
+"1377426186": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "pitch",
+"c": [
+138.2,
+-685.9
+]
+},
+"1377426187": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+196.6,
+-767.4
+]
+},
+"1377426188": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+223.3,
+-720.1
+]
+},
+"1377426190": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "pitch",
+"c": [
+207.1,
+-698.1
+]
+},
+"1377426191": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+173.7,
+-715.9
+]
+},
+"1377426192": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+179.4,
+-694.5
+]
+},
+"1378009832": {
+"surface": "WATER",
+"basis": "osm",
+"name": "water",
+"c": [
+-675.1,
+-449.8
+]
+},
+"1378009833": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "pedestrian",
+"c": [
+-567.3,
+-447.2
+]
+},
+"1378009834": {
+"surface": "WATER",
+"basis": "osm",
+"name": "water",
+"c": [
+-336.6,
+-432.8
+]
+},
+"1378009835": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-565.7,
+-436.4
+]
+},
+"1378013038": {
+"surface": "WATER",
+"basis": "osm",
+"name": "water",
+"c": [
+-583.2,
+-250.0
+]
+},
+"1378013039": {
+"surface": "WATER",
+"basis": "osm",
+"name": "water",
+"c": [
+-284.5,
+-1.5
+]
+},
+"1378013040": {
+"surface": "WATER",
+"basis": "osm",
+"name": "water",
+"c": [
+193.3,
+-10.3
+]
+},
+"1378013041": {
+"surface": "WATER",
+"basis": "osm",
+"name": "water",
+"c": [
+134.1,
+57.6
+]
+},
+"1378013042": {
+"surface": "WATER",
+"basis": "osm",
+"name": "water",
+"c": [
+159.0,
+295.9
+]
+},
+"1378013043": {
+"surface": "WATER",
+"basis": "osm",
+"name": "water",
+"c": [
+21.7,
+593.9
+]
+},
+"1378013045": {
+"surface": "WATER",
+"basis": "osm",
+"name": "water",
+"c": [
+160.3,
+1007.7
+]
+},
+"1378015875": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+222.2,
+189.8
+]
+},
+"1378015876": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+236.3,
+200.5
+]
+},
+"1378015877": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+230.2,
+194.7
+]
+},
+"1378015878": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+130.8,
+211.6
+]
+},
+"1378015879": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+108.9,
+231.0
+]
+},
+"1378015880": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+103.2,
+177.1
+]
+},
+"1378022591": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-21.4,
+-7.0
+]
+},
+"1378022592": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+21.2,
+-6.9
+]
+},
+"1378022593": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+55.1,
+-71.4
+]
+},
+"1378022594": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+92.1,
+-58.8
+]
+},
+"1378022596": {
+"surface": "PLAZA_LAWN_S",
+"basis": "seen",
+"name": "pedestrian",
+"c": [
+23.2,
+-192.4
+]
+},
+"1378022597": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "pedestrian",
+"c": [
+70.0,
+-222.4
+]
+},
+"1378022599": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "pedestrian",
+"c": [
+-14.8,
+96.9
+]
+},
+"1378022601": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-47.2,
+81.0
+]
+},
+"1378022602": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-88.4,
+73.3
+]
+},
+"1378831500": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+380.2,
+-288.4
+]
+},
+"1378831501": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+333.3,
+-260.7
+]
+},
+"1378831502": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+342.0,
+-237.2
+]
+},
+"1378831503": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+342.8,
+-249.8
+]
+},
+"1378831504": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+343.4,
+-260.9
+]
+},
+"1378831505": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+344.2,
+-273.9
+]
+},
+"1378831506": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+319.8,
+-224.8
+]
+},
+"1378831507": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+344.7,
+-281.8
+]
+},
+"1378831508": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+362.1,
+-281.2
+]
+},
+"1378831509": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+374.4,
+-280.8
+]
+},
+"1378831510": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+386.1,
+-280.4
+]
+},
+"1378831511": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+399.9,
+-273.4
+]
+},
+"1378833367": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-184.2,
+389.1
+]
+},
+"1379133410": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-208.2,
+1035.4
+]
+},
+"1379298788": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+894.7,
+196.8
+]
+},
+"1379298801": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+852.0,
+377.7
+]
+},
+"1394517267": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-595.5,
+-514.2
+]
+},
+"1394517268": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-584.3,
+-552.7
+]
+},
+"1394517269": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-567.7,
+-584.9
+]
+},
+"1442482592": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-140.3,
+699.3
+]
+},
+"1442482593": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "service",
+"c": [
+-92.7,
+721.6
+]
+},
+"1442482594": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "service",
+"c": [
+-14.9,
+732.0
+]
+},
+"1442584520": {
+"surface": "TRACK_RED",
+"basis": "assumed",
+"name": "track",
+"c": [
+-222.1,
+700.7
+]
+},
+"1442584521": {
+"surface": "TRACK_RED",
+"basis": "assumed",
+"name": "track",
+"c": [
+-265.1,
+725.1
+]
+},
+"1442584522": {
+"surface": "TRACK_RED",
+"basis": "assumed",
+"name": "track",
+"c": [
+-164.3,
+625.6
+]
+},
+"1442584524": {
+"surface": "TRACK_RED",
+"basis": "assumed",
+"name": "track",
+"c": [
+434.3,
+691.3
+]
+},
+"1442584525": {
+"surface": "TURF_ART",
+"basis": "seen",
+"name": "pitch",
+"c": [
+435.5,
+691.9
+]
+},
+"1442584526": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+488.7,
+697.0
+]
+},
+"1442584527": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+496.5,
+793.3
+]
+},
+"1442584528": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+427.7,
+789.3
+]
+},
+"1442584529": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "cycleway",
+"c": [
+367.4,
+792.2
+]
+},
+"1442584530": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+367.6,
+687.2
+]
+},
+"1442584531": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+429.2,
+597.4
+]
+},
+"1442584535": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+438.6,
+599.3
+]
+},
+"1442584536": {
+"surface": "TRACK_RED",
+"basis": "assumed",
+"name": "track",
+"c": [
+442.1,
+605.6
+]
+},
+"1442584539": {
+"surface": "TRACK_RED",
+"basis": "assumed",
+"name": "track",
+"c": [
+615.9,
+219.9
+]
+},
+"1442584540": {
+"surface": "TRACK_RED",
+"basis": "assumed",
+"name": "track",
+"c": [
+728.2,
+222.3
+]
+},
+"1442584541": {
+"surface": "TRACK_RED",
+"basis": "assumed",
+"name": "track",
+"c": [
+724.6,
+227.3
+]
+},
+"1442584547": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+606.4,
+297.6
+]
+},
+"1442584548": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+610.0,
+235.1
+]
+},
+"1442584549": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+610.8,
+210.3
+]
+},
+"1442584550": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+612.0,
+168.7
+]
+},
+"1442584551": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "pitch",
+"c": [
+689.1,
+162.4
+]
+},
+"1442584552": {
+"surface": "COURT_GREEN_RED",
+"basis": "assumed",
+"name": "pitch",
+"c": [
+660.2,
+161.2
+]
+},
+"1472764074": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+884.6,
+60.3
+]
+},
+"1478832602": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+913.8,
+12.0
+]
+},
+"1478832603": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+915.0,
+-12.5
+]
+},
+"1482326155": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-112.9,
+836.0
+]
+},
+"1482326156": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-28.3,
+843.2
+]
+},
+"1482326159": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-394.5,
+786.6
+]
+},
+"1482326160": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-299.4,
+783.9
+]
+},
+"1482326161": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-247.2,
+800.7
+]
+},
+"1524715354": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+49.9,
+107.3
+]
+},
+"1524715355": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+57.1,
+115.2
+]
+},
+"1524923838": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-346.1,
+1005.9
+]
+},
+"1524923839": {
+"surface": "GROUND_WOOD",
+"basis": "assumed",
+"name": "garden",
+"c": [
+-116.0,
+945.7
+]
+},
+"1526557809": {
+"surface": "PAVER_BROWN",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-437.4,
+-196.4
+]
+},
+"1526557811": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-414.9,
+290.4
+]
+},
+"1526557818": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-93.1,
+429.1
+]
+},
+"1526557819": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "footway",
+"c": [
+-426.6,
+639.0
+]
+},
+"1526559609": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+597.4,
+390.9
+]
+},
+"1526559610": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+608.3,
+394.0
+]
+},
+"1526559611": {
+"surface": "GRANITE_STEP",
+"basis": "assumed",
+"name": "steps",
+"c": [
+618.1,
+399.2
+]
+},
+"1526559612": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "pedestrian",
+"c": [
+605.8,
+398.9
+]
+},
+"1526559613": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "pedestrian",
+"c": [
+602.4,
+405.8
+]
+},
+"1527971827": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+178.1,
+-557.1
+]
+},
+"1527971828": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+180.3,
+-602.2
+]
+},
+"1527971840": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-138.4,
+-1051.4
+]
+},
+"1553389777": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-219.2,
+252.5
+]
+},
+"1553389778": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-134.7,
+257.0
+]
+},
+"1553389779": {
+"surface": "ASPH_OLD",
+"basis": "assumed",
+"name": "service",
+"c": [
+-328.8,
+246.0
+]
+},
+"1555042477": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+-37.3,
+516.2
+]
+},
+"1555042478": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+-0.9,
+483.8
+]
+},
+"1555042479": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+-17.7,
+525.5
+]
+},
+"1555042480": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+-0.4,
+484.7
+]
+},
+"1555042481": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+-42.7,
+494.2
+]
+},
+"1555042482": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+-27.7,
+494.0
+]
+},
+"1555042483": {
+"surface": "PAVER_GREY",
+"basis": "assumed",
+"name": "path",
+"c": [
+-43.9,
+550.1
+]
+},
+"1260420": {
+"surface": "WATER",
+"basis": "osm",
+"name": "荷花池",
+"c": [
+-385.1,
+-196.7
+]
+}
+}

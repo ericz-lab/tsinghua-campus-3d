@@ -1,0 +1,2 @@
+music.wav is made by music.py in this folder: composed and synthesised from scratch with numpy and scipy.
+No samples and no third-party material; free to use.

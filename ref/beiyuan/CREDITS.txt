@@ -1,0 +1,4 @@
+Reference only. These pictures were used to measure and to compare; none of them is used as a texture and none is published.
+sv23_*.jpg   Baidu street view of 中关村北大街, taken 2023-01-07, (c) Baidu, all rights reserved. Views computed with research/bdpano.py from the public panorama tiles, no login; hNN = heading.
+             n889 0900220012230107144508437GR, n909 0900220012230107144510999GR, n916 0900220012230107144512031GR, n933 0900220012230107144514500GR
+Also used: ref/z_north/北园.jpg (porch) and ref/z_north/清華大學食堂_北園.jpg (diagonal entrance), Wikimedia Commons, see the credits in ref/z_north
